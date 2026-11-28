@@ -105,8 +105,10 @@ describe("search", () => {
 
   it("normalizes the default root: work/ uses the repository cache and collections", async () => {
     const had = existsSync(".cache/qmd");
-    const r = await run("work", "work/", ["spec"]);
-    expect(r.results[0].file).toBe("work/spec.md");
+    // Membership, not rank: a project's own work/ files may outrank spec.md,
+    // so lift the default cap of 10 documents too.
+    const r = await run("work", "work/", ["spec"], { limit: "10000" });
+    expect(r.results.map((x: any) => x.file)).toContain("work/spec.md");
     expect(existsSync(".cache/qmd/work.sqlite")).toBe(true);
     if (!had) rmSync(".cache/qmd", { recursive: true, force: true });
   });
