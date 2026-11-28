@@ -1,6 +1,6 @@
 ---
 title: Reconstruction Requirements Specification (RRS)
-subtitle: "Project: <PROJECT_TITLE>"
+subtitle: "Project: Moral Maze — Rethinking the Welfare State (BBC Radio 4, 2012)"
 owner: governance-steward
 profile: systematic
 formalize: selected  # selected | all — see "Normative Rationality Standard"
@@ -113,6 +113,17 @@ The CAA shall be a suitable basis for further systematic investigations, facilit
 - critical assessment of widely held opinions, or 
 - future deliberation.
 
+**Speaker attribution in the map (prominent requirement).** The corpus is a
+transcript of a radio debate with multiple speakers; the argument map shall
+make visible *who* put forward each claim and argument. To this end, every
+claim and every argument in the Argdown map shall carry a speaker tag of the
+form `#speakername` (one tag per speaker, e.g. `#buerk`, `#fox`, `#mcelvoy`,
+`#longley`, `#malik`, `#bartholomew`, `#sutherland`, `#obrien`, `#jones`),
+marking the speaker who put forward that claim or argument. These tags are
+used consistently across the map and automatically translate to node colors,
+so the map visualizes the debate's speaker structure at a glance. Speaker
+attribution itself must stay faithful to the transcript.
+
 
 ## Normative Rationality Standard
 
@@ -158,6 +169,7 @@ update them accordingly.
 *Scope of Argument Map*
 - All arguments and claims directly or indirectly related to key issues and topics shall be mapped.
 - Argumentative material related to auxiliary topics may be omitted. 
+- Every mapped claim and argument carries a `#speakername` tag marking who put it forward (see *Goals and Rationale*, speaker attribution requirement); the chair's non-argumentative moderation remarks need no nodes of their own and are covered by sections/spans.
 
 *Scope of Logical Reconstructions*
 - Main arguments in argument map are logically reconstructed.
@@ -187,6 +199,7 @@ update them accordingly.
 
 *Exactness of Argument Map*
 - Highly precise argument maps are required, with carefully worded gists and propositions, and a precise layout of attack and support relations.
+- Speaker tags are precise and consistent: one canonical `#speakername` tag per speaker, applied wherever attribution holds — on claims, on argument gists, and in reconstruction files for arguments attributable to a speaker.
 
 *Exactness of Logical Reconstructions*
 - High precision analyses for select key arguments are required, with careful formalizations and precisely worded gists, premises, and conclusions.

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "ses_ddd6c0975ffemZfYbwiwr7FO2B",
+  "adapter": {
+    "name": "opencode-v2",
+    "runtime": "opencode 2.2.7"
+  },
+  "template": {
+    "version": "0.1.2",
+    "commit": "c2d586d",
+    "dirty": true
+  },
+  "client": "tui",
+  "label": null,
+  "started": "2026-11-28T14:34:11Z",
+  "ended": "2026-11-28T14:37:38Z",
+  "human_turns": 1,
+  "sessions": [
+    {
+      "id": "ses_ddd6c0975ffemZfYbwiwr7FO2B",
+      "parent": null,
+      "role": "onboarding",
+      "title": "CAA spec tags for speaker-colored argument map",
+      "outcome": "succeeded",
+      "started": "2026-11-28T14:34:11Z",
+      "ended": "2026-11-28T14:37:38Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 32,
+          "tokens": {
+            "input": 26693,
+            "output": 5003,
+            "reasoning": 1493,
+            "cache_read": 504064,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 35,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd6bfabfffecRSsBZc514SRfX",
+      "parent": "ses_ddd6c0975ffemZfYbwiwr7FO2B",
+      "role": "research-assistant",
+      "title": "Corpus survey",
+      "outcome": "succeeded",
+      "started": "2026-11-28T14:34:15Z",
+      "ended": "2026-11-28T14:34:24Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 6,
+          "tokens": {
+            "input": 13596,
+            "output": 1793,
+            "reasoning": 2,
+            "cache_read": 47808,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 10,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    }
+  ]
+}

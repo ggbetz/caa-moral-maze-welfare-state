@@ -2,14 +2,56 @@
 
 <img src="docs/assets/logo.png" alt="Argunauts logo" width="120"/>
 
-# Argunauts: [YOUR_PROJECT_TITLE]
+# Argunauts: Moral Maze — Rethinking the Welfare State
 
-[![ci](https://github.com/debatelab/argunauts-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/debatelab/argunauts-starter/actions/workflows/ci.yml)
+[![ci](https://github.com/ggbetz/caa-moral-maze-welfare-state/actions/workflows/ci.yml/badge.svg)](https://github.com/ggbetz/caa-moral-maze-welfare-state/actions/workflows/ci.yml)
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
-[![Open in GitHub Codespaces](https://img.shields.io/badge/open%20in-Codespaces-24292f?logo=github)](https://codespaces.new/debatelab/argunauts-starter)
+[![Open in GitHub Codespaces](https://img.shields.io/badge/open%20in-Codespaces-24292f?logo=github)](https://codespaces.new/ggbetz/caa-moral-maze-welfare-state)
 [![Built with argunauts-starter](https://img.shields.io/badge/built%20with-argunauts--starter-6f42c1)](https://github.com/debatelab/argunauts-starter)
 
 </div>
+
+## About this repository
+
+A comprehensive argumentation analysis of a **multi-speaker radio debate on the welfare state**: what are the key questions in the BBC Radio 4 *Moral Maze* debate "Rethinking the welfare state" (27 June 2012), which arguments do the speakers put forward, and *who* argues what against whom? The argument map tags every claim and argument with its speaker, so the debate's speaker structure becomes visible at a glance. Built with the [argunauts-starter template](https://github.com/debatelab/argunauts-starter).
+
+**Source.** One text in [`corpus/`](corpus/), verbatim, with source note:
+
+- [`moral-maze-welfare-state-2012.md`](corpus/moral-maze-welfare-state-2012.md): transcript of *The Moral Maze*, BBC Radio 4, 27 June 2012, "Rethinking the welfare state" (~8,900 words). Chair Michael Buerk; panel Claire Fox, Anne McElvoy, Clifford Longley, Kenan Malik; witnesses James Bartholomew, Romin Sutherland, Neil O'Brien, Owen Jones. From the BBC Radio 4 Moral Maze Transcripts corpus collected by Simon Wells (University of Aberdeen, 2013; CC BY 3.0).
+
+**What's in the debate.** Prompted by David Cameron's call for a radical rethink of the welfare state, the programme asks what its underlying principle is (relieving need, achieving social justice, or promoting virtue) and how negative its consequences have been. One side holds that welfare has gone beyond a safety net and creates perverse incentives and a trap of dependency; the other replies that people are naturally industrious, that welfare answers the failures of the market, and that talk of "strivers and skivers" stirs up resentment against those in need and harms their children. The format is spoken dialogue: an opening round of the panel, four witness cross-examinations, and a closing panel discussion.
+
+**Setup.** The *systematic* profile in [`work/spec.md`](work/spec.md), tailored in onboarding; decisions and the principal's answers are recorded in the [project charter](work/rfcs/0000-project-charter.md). The one change from the profile defaults is a principal requirement, **speaker attribution in the map**:
+
+```diff
+ The overarching goals of this project are to understand:
+ - What are the most important key questions discussed in the primary corpus?
+ - What are the most plausible and interesting argumentative contributions to these issues?
++
++Speaker attribution in the map (prominent requirement): every claim and every
++argument in the Argdown map shall carry a speaker tag of the form #speakername
++(e.g. #buerk, #fox, #mcelvoy, #longley, #malik, #bartholomew, #sutherland,
++#obrien, #jones), marking the speaker who put it forward.
+```
+
+The requirement is operationalized in scope (every mapped node carries a tag; the chair's moderation remarks need no nodes and are covered by sections) and exactness (one canonical tag per speaker, applied wherever attribution holds, also in reconstructions). The speaker-tag scheme is to be documented in an early RFC. Rationality standard (deductive validity in classical logic), documentation, scale and accuracy are the profile defaults. Formalization coverage is `selected`; breaking spec changes need no approval during the run.
+
+**Results.** *[TO BE FILLED after the run: completion status (`just all-validate` errors/warnings, milestones in [`work/plan.md`](work/plan.md), review-lead verdict); the key questions identified (RFC link); map size (arguments, claims, support and attack relations); how the speakers line up on the key questions; number of reconstructed and formalized arguments; run statistics (sessions, duration, models); logs in [`runs/`](runs/).]*
+
+Known weaknesses, measured against the spec:
+
+- *[TO BE FILLED: weakness 1]*
+- *[TO BE FILLED: weakness 2]*
+
+<!-- TO BE FILLED: rendered argument map
+[![Argument map of the Moral Maze debate on the welfare state, coloured by speaker](docs/assets/argument-map.png)](docs/assets/argument-map.svg)
+
+*Argument map rendered from [`work/reconstructions/main.argdown`](work/reconstructions/main.argdown), the map with the reconstructions folded in. Node colours mark the speaker who put a claim or argument forward; green arrows are supports, red arrows attacks. Click for the zoomable SVG.*
+-->
+
+**Licence note.** The corpus transcript is part of the BBC Radio 4 Moral Maze Transcripts by Simon Wells (University of Aberdeen), licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); it is not covered by this repository's AGPL-3.0 licence. Showcase bundles attached to this repository's GitHub releases (the analysis in `work/` and the run logs in `runs/`) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), except for the corpus text they reproduce, which remains under its original licence.
+
+---
 
 > [!WARNING]
 > Early development.
