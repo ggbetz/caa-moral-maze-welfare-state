@@ -1,0 +1,45 @@
+/*
+  Logical reconstruction: <Social Goods Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First reconstruction, no formalization (spec: formalize: selected — informal
+  coarse reconstruction preferred; the inference is a simple counterexample,
+  not subtle).
+
+  Sutherland's rejoinder to McElvoy's pound-in pound-out balance view
+  (corpus L155, answering L153 and L157): the balance framing counts only what
+  the individual taxpayer takes out, but taxpayers also get indirect social
+  goods — a London without high levels of homelessness and crime — which are
+  not individual take-outs. So the view is too simple.
+
+  Map edges grounded here:
+  - `[Pound In Pound Out Balance] <- <Social Goods Argument>`: declared below
+    as the conclusion's contrary against the target claim. Contrary, not
+    contradictory: "the view is too simple — not how welfare was intended to
+    work or does work" and "welfare should balance pay-in against take-out"
+    can both be asserted (one can hold the balance ideal while admitting it
+    is not the whole story).
+  NOT grounded here: `[Just Desert Claim] <- <Social Goods Argument>`. The
+  declaration was removed after re-checking corpus L153-155: Sutherland's
+  "True, but ..." (L155) concedes McElvoy's desert point (L153); his "too
+  simple" verdict targets the pound-in/pound-out ledger as an account of what
+  welfare returns, not the desert claim itself — the two are compatible, so no
+  contrary holds. Map-side consequence (change request to the project-manager):
+  the edge <Social Goods Argument> -> [Just Desert Claim] (map, under
+  <Contributory Principle Proposal>) loses its grounding and should be removed.
+*/
+
+<Social Goods Argument> #sutherland
+{implicit_premises: [3]}
+
+(1) [Pound In Pound Out Balance]: The welfare state should balance what people pay in against what they take out. // corpus L157 (McElvoy); the view under criticism
+(2) [Indirect Social Goods]: Taxpayers get indirect social goods back from the welfare state — a London without high levels of homelessness and a London without high levels of crime. // corpus L155
+(3) [Indirect Goods Are Not Individual Take-Outs]: Indirect social goods are not what a taxpayer individually takes out of the welfare state. // implicit: they accrue to everyone, regardless of what the individual paid in — "I might not take back ... the things that I put in ... but I certainly get indirect effects; indirect goods" (corpus L155)
+-- {"from": [1, 2, 3], "scheme": "Counterexample: the simple account omits a class of returns the welfare state actually provides"} --
+(4) [Pound-In Pound-Out Too Simple]: The pound-in pound-out view of what welfare returns is too simple: it is not necessarily how the welfare state was ever intended to work, or the way it does work. // corpus L155
+
+// Grounds the map edge [Pound In Pound Out Balance] <- <Social Goods
+// Argument> (see header note): if taxpayers get indirect social goods back,
+// the balance view's ledger of individual pay-ins and take-outs misses part
+// of what welfare returns. Contrary, not contradictory (see header note).
+[Pound-In Pound-Out Too Simple]
+  -> [Pound In Pound Out Balance]

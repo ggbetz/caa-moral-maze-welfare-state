@@ -1,0 +1,45 @@
+/*
+  Logical reconstruction: <Compulsion Presumes Unwillingness>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First reconstruction, no formalization (informal coarse reconstruction; the
+  inference is a straightforward presupposition objection, not subtle).
+
+  Map edges grounded here:
+  - `<Compulsion Presumes Unwillingness> -> <Compulsion to Work>` is declared as
+    the final conclusion's contrary against [Claimants Will Not Work Unless
+    Compelled] (premise (4) of <Compulsion to Work>): Fox's point (corpus L321)
+    is that compulsion suggests the problem is unwillingness, whereas the real
+    problem is a lack of jobs and provision. The two could both hold (claimants
+    may be unwilling AND jobs may be lacking), so the relation is `->`
+    (contrary), not `><` (precedent: <Jobs Before Compulsion> vs
+    [Compulsion Ensures Work]).
+  - `[Internal Failure Exists] -> <Compulsion Presumes Unwillingness>` is
+    declared as McElvoy's reply (corpus L323) against premise (2). Contrary,
+    not contradictory: an internal failure in some cases is compatible with the
+    overall problem being a lack of jobs and provision (precedent:
+    [Internal Failure Exists] vs [Desire to Work Is Innate] in
+    innate-industry-objection.argdown).
+*/
+
+<Compulsion Presumes Unwillingness> #fox
+{implicit_premises: [1]}
+
+(1) [Compulsion Presupposes Unwillingness]: Requiring people to work as a condition of support is appropriate only if the obstacle to their working lies in their own unwillingness to work. // implicit: the presupposition carried by the demand for compulsion ("the problem with compelling people to work is that it suggests that the problem is that people do not wish to work", corpus L321)
+(2) [Unemployment Problem Is External]: The moral problem of unemployment is a lack of jobs and a lack of provision, not an internal failure of the unemployed to wish to work. // corpus L321 ("a way of transforming the moral issue from a lack of jobs, a lack of a provision, to an internal failure")
+-- {"from": [1, 2], "scheme": "Presupposition objection: the presupposition of the demanded measure conflicts with the actual moral problem"} --
+(3) [Compulsion Reframes as Internal Failure]: Requiring able-bodied claimants to work as a condition of benefits transforms the moral issue of unemployment from a lack of jobs and provision into an internal failure — it suggests that the problem is that people do not wish to work, and so misplaces the real moral problem. // corpus L321
+
+// Grounds the map edge <Compulsion to Work> <- <Compulsion Presumes Unwillingness>
+// against premise (4) [Claimants Will Not Work Unless Compelled] (see header
+// note): if the real problem is the lack of jobs and provision rather than an
+// internal unwillingness, claimants' sitting at home is not the unmotivated
+// idleness the compulsion premise presupposes.
+[Compulsion Reframes as Internal Failure]
+  -> [Claimants Will Not Work Unless Compelled]
+
+// Grounds the map edge [Internal Failure Exists] -> <Compulsion Presumes
+// Unwillingness> against premise (2): McElvoy's reply (corpus L323), "there is
+// an internal failure in some cases". Contrary, not contradictory (see header
+// note).
+[Internal Failure Exists]
+  -> [Unemployment Problem Is External]

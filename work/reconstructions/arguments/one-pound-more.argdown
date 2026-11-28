@@ -1,0 +1,66 @@
+/*
+  Logical reconstruction: <One Pound More>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First reconstruction, informal coarse (R2 batch 4, no formalization).
+
+  Bartholomew's temptation argument (corpus L115-127): he keeps an open mind
+  on innateness (L115-119) and argues from temptation instead. A job that pays
+  only £1 more than benefits — for hard work, 8 hours a day, 5 days a week —
+  makes the urge to take it far weaker than when the alternative is
+  pennilessness (L123); so the urge to get a job is not overwhelming (his
+  explicit reply to Longley, L127), and people's willingness to work depends
+  on incentives rather than on an innate urge.
+
+  Map edges grounded here:
+  - `[Innateness Open] +> <One Pound More>`: premise (1) is that same map
+    claim — his agnosticism frames the argument, which proceeds from
+    temptation instead.
+  - `<One Pound More> -> [If Nature Then Work]`: declared below — if
+    willingness to work depends on incentives rather than on an innate urge,
+    then it is not the case that its being people's nature to work plus
+    available work suffices for their working of their own accord.
+  - `[Doubt Incentive Cases] -> <One Pound More>`: declared below, against
+    premise (2) — Longley denies that such marginally-better-off cases exist.
+  - `[Urge to Work Is Overwhelming] -> <One Pound More>`: grounded through the
+    declared contradictories below (Longley asserts at L125 exactly what
+    Bartholomew denies at L127), which also ground the map's claim-to-claim
+    edge `[Urge to Work Is Overwhelming] <- [Urge Not Overwhelming]`.
+*/
+
+<One Pound More> #bartholomew
+{implicit_premises: [3, 6]}
+
+(1) [Innateness Open]: Whether the desire to work is innate is not established. // corpus L115-119 ("I've no idea whether it's innate ... I've got an open mind")
+(2) [Pound-More Temptation]: There are jobs — hard work, 8 hours a day, 5 days a week — that pay only £1 more than one would make on benefits, and a job that pays only £1 more than benefits makes the urge to take it far weaker than the urge would be if one would otherwise be penniless. // corpus L123
+(3) [Marginal Gain Weakens Urge]: An urge to take a job that is far weaker when the job pays only £1 more than benefits than when the alternative is pennilessness is not a fixed, payoff-independent constant. // implicit general principle behind corpus L123
+-- {"from": [2, 3], "scheme": "Instantiation of a motivational principle"} --
+(4) [Urge Varies with Payoff]: The urge to get a job is not a fixed, payoff-independent constant: it is far weaker when the job pays only £1 more than benefits than when the alternative is pennilessness. // corpus L123
+(5) [Urge Not Overwhelming]: The urge to get a job is not overwhelming. // corpus L127 ("It's not overwhelming; it's obvious it's not overwhelming"), asserted outright
+(6) [Incentives Not Innate Urge]: If it is not established whether the desire to work is innate, and the urge to get a job is neither overwhelming nor a fixed, payoff-independent constant but varies with what a job pays relative to benefits, then people's willingness to work depends on incentives rather than on an innate urge. // implicit bridge: the variation with payoff, not any innate constant, is what governs willingness
+-- {"from": [1, 4, 5, 6], "scheme": "modus ponens on the motivational diagnosis"} --
+(7) [Willingness Depends on Incentives]: People's willingness to work depends on incentives rather than on an innate urge. // corpus L123
+
+// Grounds the map edge <One Pound More> -> [If Nature Then Work]: if people's
+// willingness to work depends on incentives rather than on an innate urge,
+// then being in their nature to work together with available work does not
+// suffice for their working of their own accord — the £1-more case is a
+// counterexample to that sufficiency conditional (corpus L123).
+[Willingness Depends on Incentives]
+  -> [If Nature Then Work]
+
+// Grounds the map edge [Doubt Incentive Cases] -> <One Pound More>: Longley's
+// denial (corpus L105, "I'm not sure these people exist", glossed on the map
+// as "a penny more") contradicts the existence of the marginally-better-off
+// cases asserted in premise (2). Judgement call: Longley says "a penny more",
+// Bartholomew's example is £1 more — read as the same class of marginal-gain
+// cases (Longley's paraphrase of the exchange, cf. <Wisconsin Evidence>).
+[Doubt Incentive Cases]
+  -> [Pound-More Temptation]
+
+// Grounds the map edge [Urge to Work Is Overwhelming] <- [Urge Not Overwhelming]
+// (claim-to-claim) and, through premise (5), the map edge
+// [Urge to Work Is Overwhelming] -> <One Pound More>: Longley asserts (L125)
+// exactly what Bartholomew denies (L127) — the urge cannot be both
+// overwhelming and not overwhelming.
+[Urge to Work Is Overwhelming]
+  >< [Urge Not Overwhelming]

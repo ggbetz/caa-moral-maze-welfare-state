@@ -1,0 +1,75 @@
+/*
+  Logical reconstruction: <Housing Benefit Structural Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First reconstruction, no formalization (M5: not a selected key argument).
+  The factual premises are inside the argument span annotated as
+  A-hb-working-households (carried by the argument node on the map).
+  NOTE: the outgoing attack on [Housing Benefit Dependency] IS declared here
+  (see below): per PM decision, Jones's working-benefit/structural-growth
+  point (corpus L279-L299) is a contrary of McElvoy's housing-benefit-
+  dependency framing (corpus L273) as a general characterization.
+  Same for the incoming attack [Household Disincentive] -> <Housing Benefit
+  Structural Argument>: McElvoy's household-disincentive claim (corpus L341)
+  does not contradict "working benefit" or the structural explanation.
+  Edge resolution (M7 grounding, applied): [Housing Benefit Goes to
+  Landlords] (corpus L283) is NOT declared contrary to [Housing Benefit
+  Dependency]: as worded (a danger-in-itself claim), the two are compatible —
+  dependency effects could accompany payments that go to landlords. Instead,
+  the landlord point is a premise of this argument (5): the subsidy is
+  captured by landlords charging extortionate rents, part of Jones's
+  structural explanation; on the map the claim supports this argument (R4).
+  [Claiming Housing Benefit Justified] (corpus L291) stands in no relation
+  to [Housing Benefit Dependency] and is declared nowhere here; on the map
+  it supports <Build Housing Instead> — its honest home, whose gist already
+  carries the blamelessness point (corpus L299).
+*/
+
+<Housing Benefit Structural Argument> #jones
+{implicit_premises: [3]}
+
+(1) [93 Percent Working Households]: Last year, 93% of new housing benefit claimants were in a household in which somebody worked. // corpus L279
+(2) [No Social Housing]: There is not the social housing: 5 million people are languishing on social-housing waiting lists. // corpus L279, L299
+(3) [Working Households Priced Out]: With soaring rents and no social housing to go to, the households that claim housing benefit are often working households who cannot afford their rent. // implicit bridge; corpus L299: "the problem is they are often in low paid work ... when rents are soaring, they can't afford to pay their rent"
+-- {"from": [1, 3], "scheme": "Statistical subsumption: the typical new claimant is a working household priced out by the housing market"} --
+(4) [Housing Benefit Is a Working Benefit]: Housing benefit is often a working benefit: most new claimants are households in which somebody works. // corpus L279
+(5) [Housing Benefit Goes to Landlords]: Housing benefit does not go to the tenant; it goes to the landlords who are charging extortionate rents. // corpus L283, L299 ("wasting it lining the pockets of landlords")
+-- {"from": [2, 3, 4, 5], "scheme": "Explanatory subsumption: the circumstances that force working households to claim — the missing social housing and the extortionate rents the subsidy flows to — explain the benefit's growth, not a dependency culture"} --
+(6) [Housing Benefit Growth Is Structural]: Housing benefit is often a working benefit whose growth reflects the lack of social housing rather than a dependency culture. // corpus L279, L299
+
+// R: Against [Housing Benefit Dependency] (McElvoy, corpus L273: incentives inherent in housing
+// benefit "lead to a dependency which may in itself just not be a good way to live ... or ... to
+// pass on to your children"). Contrary, not contradictory: as a general characterization, Jones's
+// structural explanation (corpus L279: "the reason we have so many people claiming housing benefit
+// is because there isn't the social housing"; L299: "the problem isn't lack of employment, the
+// problem is they are often in low paid work ... they can't afford to pay their rent") and
+// McElvoy's dependency framing are not both true together — if the growth is structural, the
+// "benefit creates dependency" framing is false as a general characterization. But exactly one
+// need not be true either: McElvoy herself hedges ("may in itself"; corpus L293: "I do not mean
+// for all claimants by any means"), so the dependency framing could fail for some claimants while
+// the structural explanation could also leave the in-itself concern untouched.
+[Housing Benefit Growth Is Structural]
+  -> [Housing Benefit Dependency] // against the dependency framing as a general characterization: if the benefit's growth is structural, the "benefit creates dependency" reading is false as a general description of the phenomenon
+
+// R: For [Housing Benefit Dependency] (McElvoy): her household-disincentive remark
+// (corpus L341: "here's a disincentive for the other person in their household to go to
+// work") is her own household-level instance of the dependency worry (corpus L273:
+// incentives inherent in housing benefit "lead to a dependency ... not a good thing to
+// pass on to your children"; L293: "it particularly does so for children") — the
+// disincentive is one of the incentives inherent in housing benefit, and its effect is
+// household reliance on the benefit in place of the second earner's work.
+[Household Disincentive]
+  +> [Housing Benefit Dependency]
+
+// R: McElvoy's moral-decision conclusion (corpus L341: "So somewhere, you come
+// down to a moral decision about what you think welfare is about") draws on
+// BOTH preceding points of the same passage, by the "and also ... So" syntax:
+// there is no better system ("Yes, but you don't have another system that works
+// better") AND housing benefit carries the household disincentive. Each makes
+// the welfare trade-off unavoidable, so each supports coming down to a moral
+// decision. The two relations ground the map edges from the R5 split nodes;
+// [No Better System Exists] appears here only as a co-passage claim of L341.
+[Household Disincentive]
+  +> [Welfare Moral Decision]
+
+[No Better System Exists]
+  +> [Welfare Moral Decision]

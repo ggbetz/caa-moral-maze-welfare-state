@@ -2,18 +2,1102 @@
   Argument map: central claims, argument gists, dialectical structure.
   Owned by: mapper. Included from main.argdown.
   Reference example: method/examples/censorship/reconstructions/map.argdown
+  Slice: whole corpus. Synopsis framing claims are group headings, not claim
+  nodes — every claim node carries a speaker tag; cross-witness connectivity
+  runs through direct speaker-attributed edges. Edges into reconstructed
+  arguments are grounded against work/reconstructions/arguments/*. Bridge
+  nodes are unreconstructed (grounding unchecked).
 */
 
 /*******************************/
 /***      Central Claims     ***/
 /*******************************/
 
-[Stub]: This map has not been initialized yet — replace this placeholder with the project's central claims, argument gists, and argument map, following method/examples/censorship/reconstructions/map.argdown. {isInMap: false}
+[Welfare State Is a Trap]: The welfare state as it exists is a safety net, but it is also very much a trap. #bartholomew
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-safety-net-and-trap"
+}
 
 /*******************************/
 /***     Argument Gists      ***/
 /*******************************/
 
+<Welfare State Causes Mass Unemployment>: Because at no time before the welfare state was there mass permanent unemployment, mass permanent unemployment exists entirely because of the welfare state. #bartholomew
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-welfare-causes-unemployment"
+}
+
+<Trap Abolition Argument>: Because a welfare state whose existence brings about mass permanent unemployment that would not otherwise exist is not only a safety net for the unfortunate but also very much a trap for the people caught in it, the welfare state as it exists is a safety net but also very much a trap, and if it were politically possible it should be abolished altogether. #bartholomew
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-trap-abolition"
+}
+
+<Abolition Feasibility Objection>: Because there are currently 2.5 million unemployed but fewer than 500,000 vacancies, the 2 million would not survive if the welfare state were abolished. #malik
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-abolition-feasibility"
+}
+
+<Utopian Illusion Argument>: Because the illusion that there is a utopia has led to giving people money for not working, which causes perverse results, the welfare state should be abolished. #bartholomew
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-utopia-illusion"
+}
+
+<Compulsion to Work>: Because benefits have already been cut dramatically by inflation and that is not enough, able-bodied people of working age on benefits should be compelled to work rather than allowed to sit at home. #bartholomew
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-compulsion-to-work"
+}
+
+<Government Should Provide Jobs>: Because the market may fail to create enough jobs regardless of whose fault that is, the government should provide jobs for the unemployed to do. #bartholomew
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-provide-jobs"
+}
+
+<Innate Industry Objection>: Because the desire to work is part of people's nature and they would work if the work were there, claimants need not be compelled to work. #longley
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-nature-suffices"
+}
+
+<Safety Net Persistence Argument>: Because a government-supplied safety net will persist in the real world and provide money to claimants, claimants must be required to work. #bartholomew
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-safety-net-persists"
+}
+
+<Wisconsin Evidence>: Because Wisconsin's requirement that benefits be given on the basis of work, together with childcare help, cut welfare rolls by up to 90%, requiring claimants to work moves them into jobs. #bartholomew
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-wisconsin-evidence"
+}
+
+<One Pound More>: Because a job that pays only £1 more than benefits makes the urge to take it far weaker than when the alternative is pennilessness, people's willingness to work depends on incentives rather than on an innate urge. #bartholomew
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-one-pound-more"
+}
+
+<Realist Reframe Argument>: Because in the real world it is not possible to get rid of the welfare state, the real question is what the best welfare state we can make in the real world is. #bartholomew
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-realist-reframe"
+}
+/* Bridge argument: uses Bartholomew's own concession (corpus L65) as premise.
+   Unreconstructed. */
+
+<Jobs Before Compulsion>: Because the fundamental duty society has towards the unemployed is to make sure there are enough jobs for them to take the opportunity to go and work, able-bodied claimants should not be compelled to work while not enough jobs are available. #longley
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-jobs-before-compulsion"
+}
+/* Bridge argument: Longley's priority objection (corpus L108ff) to
+   Bartholomew's compulsion demand. Unreconstructed. */
+
+/*******************************/
+/***      Further Claims     ***/
+/*******************************/
+
+[Abolish Welfare State]: If it were politically possible, the welfare state should be abolished altogether. #bartholomew
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-abolish"
+}
+
+[Abolition Impossible in Real World]: In the real world, to get rid of the welfare state is not possible. #bartholomew
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-abolition-impossible"
+}
+
+[Best Welfare State in the Real World]: The real question is what is the best welfare state we can make in the real world, and that is a worthwhile ambition. #bartholomew
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-best-welfare-state"
+}
+
+[Moral Duty to Work]: People have a moral duty to work to support themselves. #longley
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-moral-duty"
+}
+
+[Recipients Should Work]: If one lot of people is going to give another lot of people money, that second lot of people should be willing to work, and should work. #bartholomew
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-recipients-work"
+}
+
+[Will Broken by Unemployment]: Unemployment breaks unemployed people's will to work, as their depression shows. #longley
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-will-broken"
+}
+
+[Blame the System]: It is the political system that has created a trap for these people, not the people themselves. #bartholomew
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-blame-system"
+}
+
+[Jobs First Objection]: The fundamental duty society has towards the unemployed is to make sure there are enough jobs for them to take the opportunity to go and work. #longley
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-jobs-first"
+}
+
+[Doubt Incentive Cases]: People who are not working because they can make a penny more from giving up their job and living at home do not exist. #longley
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-doubt-incentive-cases"
+}
+
+[Compulsion Not Incentive]: What moves people off benefits is not incentives but compulsion — the requirement to work. #bartholomew
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-compulsion-not-incentive"
+}
+
+[Desire to Work Is Innate]: The desire to work is innate: people want work's creativity, industry and the social context and relationships that go with it. #longley
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-innate-desire"
+      - "C-anthropological-mistake"
+      - "C-fox-not-lazy"
+}
+
+[If Nature Then Work]: If it is people's nature to work and the work is there, then they go and do it. #longley
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-nature-suffices"
+}
+// Sufficiency premise of <Innate Industry Objection> (corpus L101).
+
+[Innateness Open]: Whether the desire to work is innate is not established. #bartholomew
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-innateness-open"
+}
+
+[Urge to Work Is Overwhelming]: The urge to get a job is overwhelming. #longley
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-urge-overwhelming"
+}
+
+[Urge Not Overwhelming]: The urge to get a job is not overwhelming. #bartholomew
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-urge-not-overwhelming"
+}
+
+[Twice as Many Jobs Would Cut Unemployment]: If there were twice as many jobs available than there are now, unemployment would fall drastically. #longley
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-twice-as-many-jobs"
+}
+
+[Jobs-Unemployment Curves]: The unemployment curve and the job-availability curve move together. #longley
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-curves-move"
+}
+
+[Short-Term Relationship Only]: Jobs and unemployment move together only in the short term, not necessarily in the long term. #bartholomew
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-short-term-only"
+}
+
+/*******************************/
+/***  New Rounds: Definitions  ***/
+/*******************************/
+
+# Sutherland: housing benefit, desert and the punitive turn
+
+<Board and Lodgings Precedent>: Because the abolition of the Board and Lodgings Allowance under Thatcher at the end of the 1980s saw a huge spike in rough sleeping, Cameron's plan to stop paying housing benefit to under-25s will not have the effect Cameron believes it will. #sutherland
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-board-lodgings"
+}
+
+<Contributory Principle Proposal>: Because people move in and out of work over a life course, a French-style contributory principle — 70% of the previous wage for a limited period — should be reintroduced into welfare. #sutherland
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-contributory-principle"
+}
+
+<Social Goods Argument>: Because taxpayers get indirect social goods back from the welfare state — a London without high levels of homelessness and crime — the pound-in pound-out view of what welfare returns is too simple. #sutherland
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-social-goods"
+}
+
+<Entrenchment Question>: Because it is doubtful whether a punitive carrot-and-stick welfare state is sufficient to break the perceived cycle of poverty, such a welfare state may further entrench poverty instead of solving it. #sutherland
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-entrenchment-question"
+}
+
+<Troubled Families Argument>: Because members of troubled families who should leave the household cannot leave when there is no support for them, abolishing housing benefit sends young people to stay with exactly the mates the troubled-families initiative is looking at. #sutherland
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-troubled-families"
+}
+
+[Cameron Under-25 Housing Benefit Plan]: Paying young people to move out of their parents' home does not make them independent; it just makes them dependent on other people's parents. #buerk
+// Relay note: David Cameron's point, put by the chair as the question
+// to Sutherland (corpus L143). Cameron is not a corpus speaker, so the
+// relaying speaker #buerk carries the tag; the gist names Cameron.
+
+[Pound In Pound Out Balance]: The welfare state should balance what people pay in against what they take out. #mcelvoy
+// McElvoy's reformulation of the desert conditionality she presses on
+// Sutherland (corpus L157); target of the social-goods rejoinder. No
+// annotation item.
+
+[Just Desert Claim]: A contributory principle also brings with it an idea of desert, which the current welfare state lacks. #mcelvoy
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-just-desert"
+}
+
+[Dependency on Work]: Welfare-to-work creates a dependency on work, which is the opposite of a dependency on the welfare state. #sutherland
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-work-not-dependency"
+}
+
+[Low-Pay Harm]: Work that is low paid, in very poor conditions, or causes damage to health is a bad thing for those who take it. #sutherland
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-low-pay-harm"
+}
+
+[Exploitation Floor]: There is a minimum standard for any work, beyond which it turns into outright exploitation. #sutherland
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-exploitation-floor"
+}
+
+[Third Way Encouragement]: Young people should be encouraged to see a third way between being mollycoddled at home and being sustained by the state. #fox
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-third-way"
+}
+
+<Passive Recipients Objection>: Because young people are being treated as passive recipients rather than as adults who might get up and do something about it, the young should be encouraged rather than provided for. #fox
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-passive-recipients"
+}
+
+<Structural Barriers to Work>: Because young people today have far fewer opportunities than their parents' generation — no free education, no affordable housing — work should be made to pay by looking at the barriers that exist for young people to get into work. #sutherland
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-structural-barriers"
+}
+
+<Entitlement Critique>: Because before the recession there was an ever increasing welfare dependency and a lot of young people had a sense of entitlement which was not healthy, young people should go out and get something from the world rather than asking why they cannot get a well-paid job and a house. #fox
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-entitlement-critique"
+}
+
+[No Social Circumstances]: We do not have the social circumstances to provide that third way for our young people. #sutherland
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-social-circumstances"
+}
+
+[Blame Government Not the Young]: People should not be angry with young people who make use of the welfare state; they should be angry with the government for not addressing the underlying social policy issues. #sutherland
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-blame-government"
+}
+
+[Destitution Overstated]: The warning that without more benefits we will end up with destitute homeless young people everywhere overstates the case. #fox
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-destitution-overstated"
+}
+
+[Garret Coping Objection]: Young people are being treated as though they will not cope with living in a garret — a bit of poverty, but they will get by. #fox
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-garret-coping"
+}
+
+[Abolition Causes Hidden Homelessness]: Abolishing housing benefit for under-25s leads to hidden homelessness — sofa surfing and staying with the wrong people. #sutherland
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-abolition-hidden-homelessness"
+}
+
+# O'Brien: need, desert and conditionality
+
+<Beveridge Two-Tier Design>: Because Britain has moved further than any industrialised country away from the contributory system Beveridge designed — a two-tier system in which what you have paid in is what you get out — we should move toward a system more based on what you deserve. #obrien
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-contributory-comparison"
+}
+
+[Move Toward Desert-Based System]: The welfare state should be about a bit of both need and desert, and we should move toward a system which is more based on what you deserve. #obrien
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-deserve-both"
+}
+
+[Fourth Child Objection]: If we return to the notion of the deserving and the undeserving poor, it is not clear what happens to the children of the undeserving — the fourth child in Cameron's Chinese-style three-child policy. #longley
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-fourth-child"
+}
+
+<Incentives Over Labels>: Because the terms deserving and undeserving are not particularly helpful and the real question is how people's incentives are set up so that they do the right things, policy should focus on moving people into work and reducing unemployment rather than on labelling claimants. #obrien
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-incentives-over-labels"
+}
+
+[Substantial Blame Claim]: There is quite a substantial element of blame on the people who are so called undeserving, even if one does not accept the term. #longley
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-substantial-blame"
+}
+
+<DWP Survey 30 Percent>: Because a DWP survey found that about 30% of claimants have some sort of attitudinal problem while the long-term unemployed are better described as defeated and depressed than as scroungers, the problem should be described and understood accurately rather than with the scrounger label. #obrien
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-dwp-survey"
+}
+
+[Done To Not By]: The demoralisation and brokenness of long-term unemployed people has been done to them, not done by them. #longley
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-done-to-not-by"
+}
+
+<Paternalism Argument>: Because people like the disorganised young Tesco worker lack the internal resources that the rest of us got from being set up to understand the world of working, a more paternalist system is needed for them rather than a kick up the backside. #obrien
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-paternalism"
+}
+
+[Wealth Transfer Objection]: Blaming the poor for their position is really an attempt to justify the massive transfer of wealth of the last ten or twenty years from the poor to the rich and from the young to the old. #longley
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-wealth-transfer"
+}
+
+<Five Million Workless>: Because about 5 million people were effectively workless even all the way through the debt-fuelled boom — a huge and permanent increase in the number of people who are unemployed — the welfare state must become much more activating and help to get those people into work. #obrien
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-five-million-workless"
+}
+
+<Proper Jobs Presupposition>: Because wanting to pay people to work and to create a culture of work is only useful if there is work in the first place — proper jobs at proper wages — incentive policy presupposes that such jobs exist. #malik
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-jobs-first-malik"
+}
+
+<Conditionality Argument>: Because too much thought has gone into the financial incentives to work and not enough into conditionality — what we ask people to do in return for their benefits — out-of-work benefits should be made conditional, for example community work after more than a year on benefits. #obrien
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-conditionality"
+}
+
+[US Ninety Percent Reduction]: One of the US states that went furthest in diverting people from being on welfare reduced the number of people on benefits by 90%. #obrien
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-ninety-percent"
+}
+
+[Low-Paid Workfare Immoral]: Reducing the benefit rolls by 90% means moving people into low-paid, part-time jobs, which is a deeply immoral way of dealing with the question of work and how people should look at work. #malik
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-low-paid-immoral"
+}
+
+<Fairness of Any Job>: Because polls show people think it fair, and it is fair, to expect someone supported by friends and family — or by strangers — to take a job that does not pay much more than that support, asking people to work in a job that does not pay much more than benefits is moral. #obrien
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-fairness-any-job"
+}
+
+<Working Tax Credit Counterexample>: Because nearly two million people are on working tax credit — in jobs so badly paid that they cannot survive without benefits — the argument that benefits disincentivise work simply does not work. #malik
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-tax-credit-in-work"
+}
+
+<Tax Credit Restructure>: Because about £30bn of the £33bn a year spent on tax credits is not linked to being in work at all, the money can be moved so that it pays less for not working and more for going into work. #obrien
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-tax-credit-restructure"
+}
+
+[Benefits Disincentivise Work]: Benefits take people out of jobs or disincentivise people from working. #obrien
+// Implicit premise of O'Brien's incentive case, made explicit as Malik's
+// target (corpus L243); no annotation item.
+
+# Jones: the triple crisis
+
+[Welfare Spending Too High]: Welfare spending in this country is too high. #jones
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-welfare-too-high"
+}
+
+<Triple Crisis Argument>: Because the benefit bill has grown not from lazy scroungers but from a triple crisis — housing benefit lining the pockets of wealthy landlords because we stopped building social housing, tax credits subsidising low pay, and an unemployment crisis from deindustrialisation and the disappearance of skilled middle-income jobs — the growth of welfarism has structural causes rather than a loss of self-reliance: the number of people on benefits has soared simply because the jobs that once existed disappeared, not because of the welfare state. #jones
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-triple-crisis"
+      - "A-jobs-vanished"
+}
+
+[Solidarity Objection]: Cameron's strategy exploits tensions in working-class Britain — between the working poor and the unemployed, the non-disabled and the disabled, and private and public sector workers. #jones
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-exploit-tensions"
+}
+
+[Safety Net in Full Employment]: The welfare state was set up as a safety net in a time of near full employment. #jones
+// No annotation item of its own — the C-exploit-tensions span covers the
+// whole passage (corpus L257) and keeps its label [Solidarity Objection].
+
+[Welfarism Demoralises]: The sense of individual self-reliance — standing on your own two feet, doing everything to avoid taking money from the state — has been sapped away, chipped away at, by the growth of welfarism. #fox
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-self-reliance-sapped"
+      - "C-fox-demoralising-impact"
+}
+
+<No Jobs To Take Objection>: Because the presumption is that those part-time jobs exist, but for example there is only one vacancy for every nine jobseekers in Cardiff near Merthyr Tydfil, people on benefits are not refusing jobs that are there to be taken — pride would mean forcing their children to suffer. #jones
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-no-jobs-available"
+}
+
+[Sense of Entitlement]: Young people have a sense of entitlement from the state rather than a sense of self-reliance. #fox
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-entitlement-assertion"
+}
+
+<Royal Mail Evidence>: Because Royal Mail was overwhelmed with tens of thousands of young people for about 15,000 seasonal vacancies, young people are desperate for work rather than entitled. #jones
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-royal-mail-evidence"
+}
+
+[Housing Benefit Dependency]: There are incentives inherent in housing benefit, particularly when it is begun at an early age, which lead to a dependency that is not a good way to live and is passed on to children. #mcelvoy
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-hb-dependency"
+}
+
+<Housing Benefit Structural Argument>: Because 93% of new housing benefit claimants last year were in a household in which somebody worked, and 5 million people languish on social-housing waiting lists, housing benefit is often a working benefit whose growth reflects the lack of social housing rather than a dependency culture. #jones
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-hb-working-households"
+}
+
+[Housing Benefit Goes to Landlords]: Housing benefit does not go to the tenant; it goes to the landlords who are charging extortionate rents. #jones
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-hb-landlords"
+}
+
+[Claiming Housing Benefit Justified]: In the current context — no social housing, 5 million people on waiting lists, extortionate rents — people who cannot pay their rent should claim housing benefit, and that is not their fault. #jones
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-claiming-hb-justified"
+}
+
+<Build Housing Instead>: Because the money spent on housing benefit could instead be used to build housing — stimulating the economy, creating jobs, bringing down the welfare bill and the social-housing waiting list — the spending should be redirected to building housing, and the people rationally claiming housing benefit cannot be blamed. #jones
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-build-housing-instead"
+}
+
+# Panel review
+
+[Welfarism Impact Discussion]: Welfarism has a cultural impact — self-reliance is not encouraged culturally, and this is reflected in a benefits system that has grown disproportionately — so there has to be a serious discussion about the impact of welfarism. #fox
+// Fox's panel-round claim (corpus L309): she asserts the impact itself (self-
+// reliance "not encouraged culturally"; benefits system grown
+// disproportionately) and on that ground demands "a serious discussion about
+// the impact of welfarism". Label kept stable for the annotation cross-link.
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-impact-welfarism"
+}
+
+<Passive Dependence Evidence>: Because many young people have become so passively dependent on somebody else sorting things out for them that they say "Why should I take that job? I don't want to get up that early" — as the riots last year showed — the sapping of morale is the real lived experience of ordinary working class people. #fox
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-dependency-evidence"
+}
+
+<Compulsion Presumes Unwillingness>: Because compelling people to work suggests that the problem is that people do not wish to work, compulsion transforms the moral issue from a lack of jobs and provision into an internal failure. #fox
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-compulsion-presumes"
+}
+
+[Internal Failure Exists]: There is an internal failure in some cases — not everyone has an innate desire to work, as the parable of the talents tells us. #mcelvoy
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-internal-failure"
+}
+
+[Any-Job Immoral]: The idea that people should take any job at any wages and any conditions is an immoral position to take. #malik
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-any-job-immoral"
+}
+
+<Low-Pay Subsidy Objection>: Because people on the minimum wage are usually forced to take on benefits, the state is subsidising employers who refuse to pay people decent wages, and saying the state should punish you in order to teach you self-reliance is the English public school version of morality. #malik
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "A-low-pay-subsidy"
+}
+
+[No Better System Exists]: There is no other system that works better. #mcelvoy
+// No annotation item of its own — the C-hb-household-disincentive span
+// covers the whole passage (corpus L341) and keeps its label
+// [Household Disincentive].
+
+[Household Disincentive]: Housing benefit, which many working people get, creates a disincentive for the other person in the household to go to work. #mcelvoy
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-hb-household-disincentive"
+}
+
+[Welfare Moral Decision]: Somewhere, one comes down to a moral decision about what welfare is about. #mcelvoy
+// No annotation item of its own — see [Household Disincentive].
+
+[Too Many Deserving Categories]: We cannot start dividing the population between the deserving and the undeserving because there are too many people included in those categories. #longley
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-knock-down"
+}
+
+[Circumstances of Having Children]: The fourth-undeserving-child point is a very good one, but people do not just start having children without their other circumstances being taken into account — the broader circumstances are what we need to get to the nub of. #mcelvoy
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-circumstances-children"
+}
+
+[Common Moral Seriousness]: The thinkers of the right recognise that there are serious problems and that the way people find themselves parked, not participating in society, is a serious moral issue; the disagreement is over whose fault it is and what to do about it. #longley
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-common-ground"
+}
+
+[Build More Housing]: More housing should be built, including over the green belt. #fox
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-fox-more-housing"
+}
+
+[Perverse Incentives Charge]: The welfare state has gone too far and provided perverse incentives that encourage people not to work, to have children they cannot afford, and to become and continue to be dependent on others. #buerk
+// Relay note: David Cameron's charge, relayed by the chair as the debate
+// framing (corpus L9). Cameron is not a corpus speaker, so the relaying
+// speaker #buerk carries the tag; the gist names the charge (precedent:
+// [Cameron Under-25 Housing Benefit Plan]).
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-perverse-incentives"
+}
+
+[Reform Avoids Dependency Trap]: The welfare state at its best balances moral and practical considerations, but it needs thoughtful reform to avoid its tendency to trap people in dependency as a way of life — so Mr Cameron was within his rights to raise the issue. #mcelvoy
+// McElvoy's opening position statement (corpus L15).
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-mcelvoy-reform-trap"
+}
+
+[Debate Is Moralising]: The current debate deflects attention from the market's failures onto the supposed moral fecklessness of individuals; politicians are not taking a moral stance over welfare reform, they are simply moralising. #malik
+// Malik's opening position statement (corpus L19).
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-moralising"
+}
+
+[Welfarism Beyond Safety Net]: Welfarism has gone far beyond a safety net, or anything compassionate, and has become an all-consuming be-all and end-all for a significant minority of society. #fox
+// Fox's opening position statement (corpus L21).
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-fox-beyond-safety-net"
+}
+
+[Welfarism Encourages Dependency]: We actually encourage people to become dependent on the state, and that is no good for anybody. #fox
+// Fox's opening endorsement of the dependency component of the charge
+// (corpus L21).
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-fox-encourage-dependency"
+}
+
+[Resentment Endangers Solidarity]: Stirring up resentment towards people who need welfare to keep house and home together is very dangerous to the solidarity which civilization requires. #longley
+// Longley's opening warning (corpus L11).
+{
+  annotation_ids:
+    work/annotations/moral-maze-welfare-state-2012.yml:
+      - "C-opening-resentment"
+}
+
 /*******************************/
 /***      Argument Map       ***/
 /*******************************/
+
+[Welfare State Is a Trap]
+  <+ <Trap Abolition Argument>
+  +> [Blame the System]
+  // Bartholomew (corpus L91-L95): "I don't blame the people– … I blame the
+  // political system that has created a trap for these people"; declared as
+  // (3) +> [Blame the System] in welfare-state-trap-abolition.argdown:24.
+
+[Abolish Welfare State]
+  <- <Abolition Feasibility Objection>
+  <+ <Utopian Illusion Argument>
+  <+ <Trap Abolition Argument>
+  // Bartholomew also asserts [Abolition Impossible in Real World] (corpus
+  // L65): a concession, not a contradiction of this conditional thesis, so
+  // no attack.
+
+[Blame the System]
+  // No support edge to <Welfare State Causes Mass Unemployment>: the blame
+  // verdict (corpus L95) presupposes the trap rather than supporting the
+  // causal claim; it is the upshot of the trap thesis, grounded by the edge
+  // from [Welfare State Is a Trap] above.
+  // No edge from [Will Broken by Unemployment]: Longley's L89 assertion is
+  // his own pressing point, not Bartholomew's ground for blaming the system
+  // (L91-L95), and no argument file declares the relation.
+
+// Longley builds the broken-will point on Bartholomew's own concession of
+// depression among the unemployed (corpus L87, L89, L91) and presses it
+// against the fecklessness hypothesis: if unemployment, not innate idleness,
+// breaks the will, the remedy lies in providing jobs, not in compelling work
+// (L97). Claim-to-argument edge; support is defeasible, not entailment.
+// Unreconstructed target: lands in relations-unchecked.
+[Will Broken by Unemployment]
+  +> <Jobs Before Compulsion>
+
+<Realist Reframe Argument>
+  <+ [Abolition Impossible in Real World]
+  +> [Best Welfare State in the Real World]
+  // Corpus L65: accepting that abolition is impossible is why the real
+  // question is the best welfare state in the real world.
+
+[Abolition Impossible in Real World]
+  +> [Best Welfare State in the Real World]
+  +> <Safety Net Persistence Argument>
+  // Corpus L103: "my position, being realistic, is that we're not going to
+  // get rid of the welfare state. There will be a government supplied
+  // safety net ... and then you must require them to work." The same
+  // impossibility premise grounds the persistence argument.
+
+<Compulsion to Work>
+  <+ [Recipients Should Work]
+    <+ [Moral Duty to Work]
+  <+ [Compulsion Not Incentive]
+  <+ <Safety Net Persistence Argument>
+  <+ <Wisconsin Evidence>
+  <- <Innate Industry Objection>
+    <+ [Desire to Work Is Innate]
+      // McElvoy (corpus L323, "there is an internal failure in some cases",
+      // "I disagree with Clifford on this as well") attacks the blanket
+      // innateness premise (1) of the objection — contrary, not
+      // contradictory (innate-industry-objection.argdown L53-54).
+      <- [Internal Failure Exists]
+    <+ [If Nature Then Work]
+  <- <Jobs Before Compulsion>
+    <+ [Jobs First Objection]
+      <+ <Government Should Provide Jobs>
+  <- <Entrenchment Question>
+  // Sutherland (corpus L159, recalled by the chair at L319): a punitive
+  // carrot-and-stick welfare state may further entrench poverty.
+  <- <Compulsion Presumes Unwillingness>
+  // Fox's panel objection to the compulsion demand (corpus L321).
+
+// The counterfactual (corpus L129-L139) is Longley's pressing point on job
+// scarcity, not a ground for the normative duty claim, and no reconstruction
+// declares such a relation (annotated support routed to the project-manager
+// for the annotator). [Jobs First Objection] stays connected via
+// <Government Should Provide Jobs>. The node keeps its own subdebate:
+[Twice as Many Jobs Would Cut Unemployment]
+  <+ [Jobs-Unemployment Curves]
+  <- [Short-Term Relationship Only]
+
+// The £1-more point bears on the sufficiency of desire ([If Nature Then Work]),
+// not on compulsion per se (corpus L123).
+[If Nature Then Work]
+  <- <One Pound More>
+
+<One Pound More>
+  <+ [Innateness Open]
+  // Bartholomew keeps an open mind whether the desire to work is innate
+  // (corpus L115-123) and argues from temptation instead: willingness to
+  // work depends on incentives rather than on an innate urge (L123).
+  <- [Doubt Incentive Cases]
+    <- <Wisconsin Evidence>
+  <- [Urge to Work Is Overwhelming]
+    <- [Urge Not Overwhelming]
+
+// The framing debate: the chair-relayed charge (corpus L9) frames the whole
+// hearing; the panel openings (corpus L11-L21) answer it. All edges below
+// are claim-to-claim relations grounded in the opening passages; targets are
+// unreconstructed claims, so grounding is unchecked.
+# Framing: the perverse-incentives charge
+
+[Perverse Incentives Charge]
+  <- [Desire to Work Is Innate]
+  // Longley (corpus L11): behind the charge is "a fundamental anthropological
+  // mistake — he assumes that people are incentivised to remain unemployed";
+  // the innateness thesis contradicts the incentive assumption of the charge;
+  // declared in innate-industry-objection.argdown:66.
+  <+ [Reform Avoids Dependency Trap]
+  // McElvoy (corpus L15): Mr Cameron "was perfectly within his rights to
+  // raise that".
+  <+ [Welfarism Encourages Dependency]
+  // Fox (corpus L21) endorses the charge's dependency component: "we
+  // actually encourage people to become dependent on the state".
+  // [Benefits Disincentivise Work] (O'Brien, corpus L243) restates the
+  // charge's work-disincentive component in the O'Brien round; the two are
+  // parallel statements, not inferentially linked, so no edge.
+  // No edge from [Debate Is Moralising]: Malik's moralising diagnosis
+  // (corpus L19) attacks the charge's framing, not its truth — no relation
+  // is declared in any argument file. [Debate Is Moralising] is kept as a
+  // documented isolate (precedent: [Circumstances of Having Children]).
+
+[Reform Avoids Dependency Trap]
+  // McElvoy (corpus L15) concedes the tendency "to trap people in
+  // dependency as a way of life" — partial support for Bartholomew's trap
+  // thesis from the reform camp; declared in
+  // welfare-state-trap-abolition.argdown:37.
+  +> [Welfare State Is a Trap]
+
+[Welfarism Beyond Safety Net]
+  +> [Welfarism Impact Discussion]
+  // Fox's opening assessment (corpus L21) is the ground for her later impact
+  // claim (corpus L309).
+
+[Resentment Endangers Solidarity]
+  +> [Solidarity Objection]
+  // Longley's opening warning (corpus L11) supports Jones's exploitation
+  // charge (corpus L257): both claim the government's strategy sets
+  // working-class groups against each other — whether by stirring resentment
+  // towards welfare recipients or by exploiting tensions between the working
+  // poor and the unemployed.
+
+# The dependency pole
+
+<Trap Abolition Argument>
+  <+ <Welfare State Causes Mass Unemployment>
+  <- <Triple Crisis Argument>
+  // Jones (corpus L251, L261): benefit growth tracks vanished skilled jobs
+  // and the failure to build social housing, not welfare-induced dependency;
+  // the grounded relation attacks the causal premise the two arguments share
+  // (triple-crisis-argument.argdown).
+
+[Safety Net in Full Employment]
+  +> [Solidarity Objection]
+  // Jones (corpus L257): the safety net was set up for a time of near full
+  // employment — "that's the difference, that's a crucial difference" —
+  // which is what makes Cameron's strategy a departure.
+
+[Welfarism Impact Discussion]
+  <+ [Common Moral Seriousness]
+  // Longley's common ground (corpus L305) that all sides recognise the
+  // serious moral issue underwrites Fox's impact claim (corpus L309).
+
+# The structural pole
+
+<Triple Crisis Argument>
+  <+ [Welfare Spending Too High]
+  // Jones's concession (corpus L251) frames the explanandum of his
+  // structural explanation; kept as pragmatic premise support, not as the
+  // argument's conclusion.
+
+# The desert-and-children mediator
+
+// The corpus-grounded cross-witness edges run directly:
+
+[Low-Pay Harm]
+  +> <Entrenchment Question>
+  // Sutherland's low-pay harm claim (corpus L167: "If it's low paid … then
+  // certainly I think it is") is his answer in the same punitive-welfare-to-
+  // work exchange that grows out of his entrenchment worry (corpus L159).
+  // That low-paid workfare can harm those who take it is his ground for the
+  // worry that the punitive approach may make things worse.
+  // No edge from [Low-Paid Workfare Immoral]: Malik's verdict (corpus L239)
+  // and Sutherland's harm claim (corpus L167) are parallel evaluations — an
+  // immoral policy is not thereby harmful to those who take it — and no
+  // reconstruction declares a support relation between them (pending change
+  // request to the project-manager).
+
+# Witness: Romin Sutherland — housing benefit, desert, punitive turn
+
+[Cameron Under-25 Housing Benefit Plan]
+  <- <Board and Lodgings Precedent>
+
+[Pound In Pound Out Balance]
+  <- <Social Goods Argument>
+  +> [Move Toward Desert-Based System]
+  // McElvoy's pay-in/take-out rationale (corpus L157): everyone should put a
+  // pound in for every pound they take out, because "we do need to get back
+  // to this idea of desert". Grounded in fourth-child-knock-down.argdown.
+
+<Contributory Principle Proposal>
+  +> [Move Toward Desert-Based System]
+  // Sutherland's French-style contributory principle (corpus L151) embodies
+  // the paid-in/paid-out desert design O'Brien urges (corpus L209).
+  <+ [Just Desert Claim]
+
+[Dependency on Work]
+  <- [Low-Pay Harm]
+    <+ [Exploitation Floor]
+
+[Third Way Encouragement]
+  <- [No Social Circumstances]
+    <- <Passive Recipients Objection>
+
+<Passive Recipients Objection>
+  <- <Structural Barriers to Work>
+
+<Structural Barriers to Work>
+  <- <Entitlement Critique>
+
+<Entitlement Critique>
+  <- [Blame Government Not the Young]
+
+[Abolition Causes Hidden Homelessness]
+  <- [Destitution Overstated]
+  <- [Garret Coping Objection]
+  <+ <Troubled Families Argument>
+
+[Blame Government Not the Young]
+  <+ [Abolition Causes Hidden Homelessness]
+
+# Witness: Neil O'Brien — need, desert, conditionality
+
+[Move Toward Desert-Based System]
+  <+ <Beveridge Two-Tier Design>
+  <- [Too Many Deserving Categories]
+  // Longley's panel-round knock-down repeats his fourth-child objection
+  // against the desert-based direction (corpus L347). The attack runs through
+  // the bridging premises of fourth-child-knock-down.argdown
+  // ([Undeserving Includes the Innocent] -> [Too Many Deserving Categories]);
+  // no reconstruction declares a direct relation from [Fourth Child
+  // Objection], so no direct edge.
+  // No edge from [Circumstances of Having Children]: McElvoy accepts the
+  // knock-down ("a very good point", corpus L353) and redirects to the
+  // broader circumstances of having children; her remark does not
+  // contradict "we cannot start dividing" as worded, and
+  // fourth-child-knock-down.argdown declares no such attack. The node is
+  // intentionally left without an edge rather than connected by fiat.
+
+[Fourth Child Objection]
+  <- <Incentives Over Labels>
+    <- [Substantial Blame Claim]
+      <- <DWP Survey 30 Percent>
+
+<DWP Survey 30 Percent>
+  <+ [Done To Not By]
+  <+ <Paternalism Argument>
+    <- [Wealth Transfer Objection]
+      <- <Five Million Workless>
+
+<Five Million Workless>
+  <+ <Conditionality Argument>
+    <+ [US Ninety Percent Reduction]
+  <- <Proper Jobs Presupposition>
+  <- <Working Tax Credit Counterexample>
+
+<Conditionality Argument>
+  <- [Low-Paid Workfare Immoral]
+    <- <Fairness of Any Job>
+
+[Benefits Disincentivise Work]
+  <- <Working Tax Credit Counterexample>
+
+<Tax Credit Restructure>
+  -> <Working Tax Credit Counterexample>
+
+# Witness: Owen Jones — the triple crisis
+
+[Welfarism Demoralises]
+  +> <Entrenchment Question>
+  // Sutherland (corpus L159) picks up "this idea of this demoralisation" and
+  // asks whether a punitive carrot-and-stick welfare state can break the
+  // perceived cycle — his question presupposes the sapping thesis.
+  +> [Third Way Encouragement]
+  // Fox (corpus L177): "One of my concerns is this demoralisation question"
+  // — the sapping concern is why she urges a third way for the young.
+  <- <No Jobs To Take Objection>
+  <+ <Passive Dependence Evidence>
+  <+ [Sense of Entitlement]
+  // Fox asserts the entitlement herself in cross-examination (corpus L267).
+  <+ [Welfarism Impact Discussion]
+  // Fox's impact claim (corpus L309) supports the sapping thesis.
+
+[Sense of Entitlement]
+  <- <Royal Mail Evidence>
+
+[Housing Benefit Dependency]
+  <- <Build Housing Instead>
+    <+ [Build More Housing]
+
+[Housing Benefit Goes to Landlords]
+  // The declared contrary [Housing Benefit Growth Is Structural] ->
+  // [Housing Benefit Dependency] makes this claim's attack on the dependency
+  // thesis a support of the structural argument; premise (5) (corpus L283,
+  // L299).
+  +> <Housing Benefit Structural Argument>
+
+[Claiming Housing Benefit Justified]
+  // Jones's answer that claiming is justified in the current context
+  // (corpus L291) is the normative core of the build-housing argument
+  // (corpus L299). Target unreconstructed: relations-unchecked.
+  +> <Build Housing Instead>
+
+[Household Disincentive]
+  // McElvoy's household disincentive remark (corpus L273ff) supports the
+  // dependency worry (annotated C-hb-household-disincentive supports
+  // C-hb-dependency).
+  +> [Housing Benefit Dependency]
+  +> [Welfare Moral Decision]
+  // The no-better-system premise and the moral-decision conclusion
+  // (corpus L341) are declared in housing-benefit-structural-argument.argdown,
+  // so the direct edge is drawn and grounded.
+
+[No Better System Exists]
+  +> [Welfare Moral Decision]
+
+<Housing Benefit Structural Argument>
+  // The declared contrary [Housing Benefit Growth Is Structural] ->
+  // [Housing Benefit Dependency] grounds the annotated attack
+  // (A-hb-working-households attacks C-hb-dependency, corpus L279, L299).
+  -> [Housing Benefit Dependency]
+
+# Panel review
+
+<Fourth Child Knock-Down>: Because a division of the population between the deserving and the undeserving applies to households, so that the innocent — like Cameron's fourth child — would fall into the undeserving category in numbers too large for the division to carry, we cannot start dividing the population between the deserving and the undeserving. #longley
+  // Longley's panel-round knock-down (corpus L347) restating his
+  // fourth-child question (corpus L213); reconstructed in
+  // fourth-child-knock-down.argdown, which routes it through the bridging
+  // premises [Undeserving Includes the Innocent] and [Too Many Deserving Categories].
+  // No annotation item is labelled with this argument node, so it carries no
+  // annotation_ids; its claim ([Fourth Child Objection]) carries the
+  // cross-references.
+
+[Any-Job Immoral]
+  <+ <Low-Pay Subsidy Objection>
+  -> <Fairness of Any Job>
+  // Malik's panel restatement (corpus L331) of his thesis (corpus L239)
+  // attacks O'Brien's fairness-of-any-job conclusion (corpus L241);
+  // connects the panel component to the Malik–O'Brien exchange.
+
+<Compulsion Presumes Unwillingness>
+  <- [Internal Failure Exists]

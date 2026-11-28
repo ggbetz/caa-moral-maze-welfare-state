@@ -1,0 +1,60 @@
+/*
+  Logical reconstruction: <Five Million Workless>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First reconstruction, no formalization (M5: not a selected key argument).
+  This reconstructs O'Brien's reply (corpus L231) to Longley's wealth-transfer
+  charge (corpus L225). Map edges grounded here:
+  - `[Wealth Transfer Objection] <- <Five Million Workless>`: declared below as
+    [Welfare State Must Activate] -> [Wealth Transfer Objection]. O'Brien
+    opens "No, I'm not trying to justify anything" (corpus L227) and replaces
+    the blame-of-the-poor diagnosis with a structural one: what happened is a
+    huge and permanent increase in the number of people who are unemployed.
+    That is contrary to, not the contradictory of, Longley's claim that
+    blaming the poor justifies a wealth transfer — O'Brien could still hold
+    some blame views alongside the structural diagnosis — but the structural
+    fact undercuts the charge that his agenda is blame-justification.
+  - `<Five Million Workless> <+ <Conditionality Argument>` (the conditionality
+    case supports the call for an activating welfare state): declared below as
+    [Make Benefits Conditional] +> [Widespread Worklessness Calls for
+    Activation], using the
+    verbatim conclusion of <Conditionality Argument> (corpus L237); making
+    benefits conditional is one of the levers by which the benefit system is
+    made "much more activating" (corpus L231).
+  Incoming attacks <Proper Jobs Presupposition> -> <Five Million Workless> and
+  <Working Tax Credit Counterexample> -> <Five Million Workless> are grounded
+  in their own arguments' files (both unreconstructed at this writing; the
+  edges stay unchecked until their owners reconstruct them).
+*/
+
+<Five Million Workless> #obrien
+{implicit_premises: [4]}
+
+(1) [Claimant Count Too Narrow]: We kidded ourselves during the last decade that we had solved the problem of unemployment, because we were just looking at the claimant count, a very narrow measure of unemployment. // corpus L231
+(2) [Five Million Workless Through the Boom]: On the wider measure of all the people on benefits — incapacity benefit, income support and more — about 5 million people were effectively workless, even all the way through the years of the debt-fuelled boom. // corpus L231
+(3) [Huge Permanent Workless Increase]: There has been a huge and permanent increase in the number of people who are unemployed (effectively workless). // corpus L231
+(4) [Widespread Worklessness Calls for Activation]: When a large and permanent part of the working-age population is effectively workless, the benefit system should be made activating — aimed at moving those people into work — rather than merely paying cash benefits. // implicit normative bridge: presupposed by O'Brien's "we need to think much harder about how we can make the benefit system, the whole welfare state much more activating" (corpus L231)
+-- {"from": [1, 2, 3, 4], "scheme": "Practical syllogism: measured properly, worklessness is huge and permanent (1-3); a system facing that should be activating (4)"} --
+(5) [Welfare State Must Activate]: The benefit system, the whole welfare state, should become much more activating, so as to help get those people into work. // corpus L231
+
+// Grounds the map edge [Wealth Transfer Objection] <- <Five Million Workless>
+// (see header note). Declared from the conclusion, as the map edge runs from
+// the argument: O'Brien replies "No, I'm not trying to justify anything"
+// (corpus L227) and offers a structural diagnosis instead — a huge and
+// permanent increase in the number of people who are unemployed (corpus
+// L231). If the driver of his welfare-state agenda is the activation needed
+// to move a huge workless population into work, then blaming the poor is not
+// what his position is doing — contrary to Longley's imputed
+// blame-justifies-the-transfer diagnosis, not its contradictory (O'Brien
+// could still hold some blame views alongside the structural diagnosis).
+[Welfare State Must Activate]
+  -> [Wealth Transfer Objection]
+
+// Grounds the map edge <Five Million Workless> <+ <Conditionality Argument>
+// (i.e. <Conditionality Argument> +> <Five Million Workless>; see header
+// note): the case for conditional benefits (corpus L237) is itself a case
+// for making the benefit system more activating, so it supports the
+// normative bridge that a workless population calls for activation. Support,
+// not entailment: conditionality is one lever of the activation the premise
+// calls for.
+[Make Benefits Conditional]
+  +> [Widespread Worklessness Calls for Activation]

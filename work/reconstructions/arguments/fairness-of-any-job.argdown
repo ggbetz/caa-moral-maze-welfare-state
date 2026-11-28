@@ -1,0 +1,48 @@
+/*
+  Logical reconstruction: <Fairness of Any Job>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First reconstruction, no formalization (informal coarse reconstruction; a
+  fairness analogy, not a subtle inference).
+
+  Map edges grounded here:
+  - `<Fairness of Any Job> -> [Low-Paid Workfare Immoral]` is declared as the
+    final conclusion's contrary against Malik's claim (corpus L239): O'Brien
+    holds it moral to ask people to work in a job that does not pay much more
+    than benefits; Malik holds that a job system moving people into such
+    low-paid work is deeply immoral. The claims target different objects
+    (asking an individual vs. a system of dealing with the unemployed), so the
+    relation is `->` (contrary), not `><`.
+  - `[Any-Job Immoral] -> <Fairness of Any Job>` is declared as Malik's panel
+    restatement (corpus L331) against premise (2). Again contrary, not
+    contradictory: Malik's "any job at any wages, any conditions" is more
+    radical than O'Brien's "a job that does not pay much more than benefits"
+    (minimum wage and conditionality excluded from Malik's "any conditions"?
+    contested), but they cannot both guide the same expectation.
+*/
+
+<Fairness of Any Job> #obrien
+{implicit_premises: [3, 5]}
+
+(1) [Polls Endorse Fairness]: Polls show that most people think it fair to expect someone on out-of-work benefits to take a job that does not pay much more than those benefits. // corpus L241 ("if you look at the polls, people think that is fair")
+(2) [Support Analogy Fairness]: It is fair to expect someone who is supported by others to take a job that does not pay much more than that support — and this expectation is stronger when the supporters are not friends and family but other people one does not even know. // corpus L241 (the unemployed friend supported by family who is offered a no-better-paid job: "we would still expect you to take that job, and that argument is even stronger if the people you're relying on are ... other people you don't even know")
+(3) [Benefits Are Support by Strangers]: Being on out-of-work benefits is being supported by other people one does not even know. // implicit: the analogy bridge — benefits are paid for by strangers (fellow citizens/taxpayers), which is exactly the case in which the expectation is strongest
+-- {"from": [2, 3], "scheme": "Argument by analogy: the fair expectation in the friends-and-family case transfers, a fortiori, to the strangers case of benefit receipt"} --
+(4) [Benefits Case Fairness]: It is fair to expect someone on out-of-work benefits to take a job that does not pay much more than those benefits.
+(5) [Fair to Expect Is Moral to Ask]: What it is fair to expect of a person, it is moral to ask of them. // implicit normative bridge between fairness and the permissibility of asking
+-- {"from": [1, 4, 5], "scheme": "Convergence verdict: the fairness judgment reached by analogy (4) coincides with considered public opinion (1), and under the fair-to-ask bridge (5) yields the moral permissibility of asking"} --
+(6) [Any-Job Fair]: It is moral to ask people on out-of-work benefits to work in a job that does not pay much more than those benefits. // corpus L241
+
+// Grounds the map edge <Fairness of Any Job> -> [Low-Paid Workfare Immoral]
+// (see header note): O'Brien's verdict conflicts with Malik's condemnation of
+// the low-paid job system (corpus L239).
+[Any-Job Fair]
+  -> [Low-Paid Workfare Immoral]
+
+// Grounds the map edge [Any-Job Immoral] -> <Fairness of Any Job> against
+// premise (2): Malik's panel restatement (corpus L331) denies that people
+// should be expected to take just any job. Contrary, not contradictory (see
+// header note): Malik's "any job at any wages, any conditions" outruns
+// O'Brien's "a job that does not pay much more than benefits", so both could
+// be false in the gap between them.
+[Any-Job Immoral]
+  -> [Support Analogy Fairness]

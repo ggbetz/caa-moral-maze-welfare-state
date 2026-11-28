@@ -1,0 +1,47 @@
+/*
+  Logical reconstruction: <Passive Recipients Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First reconstruction, no formalization (tier 2; informal coarse preferred).
+
+  Head of the Fox–Sutherland exchange over the third way (corpus L177-L185):
+  Fox raises the third way herself (L177); Sutherland agrees in principle but
+  says we do not have the social circumstances to provide it (L179); Fox
+  objects to the provision framing (L181): the young are young adults who
+  might get up and do something about it, not passive recipients of something
+  to be handed to them — so the young should be encouraged rather than
+  provided for.
+
+  Map edges grounded here:
+  - `<Passive Recipients Objection> -> [No Social Circumstances]`: declared
+    below; the conclusion's provision/encouragement contrast attacks
+    Sutherland's provision-framed claim that the social circumstances to
+    provide the third way are lacking. Contrary, not contradictory: Fox grants
+    "in a way that's where I'm going" (L181) — the third way as a goal is
+    shared; what she rejects is that it must be provided by social
+    circumstances rather than reached through the young's own activity.
+    Defeasible: encouragement might still need some social circumstances.
+  - `<Structural Barriers to Work> -> <Passive Recipients Objection>`
+    (incoming, Sutherland's reply, corpus L183): grounded on the source side
+    once <Structural Barriers to Work> is reconstructed; the source is
+    currently an unreconstructed bridge argument, so no declaration is due
+    here.
+*/
+
+<Passive Recipients Objection> #fox
+{implicit_premises: [3]}
+
+(1) [Young Treated as Passive Recipients]: In this debate, young people are being treated as passive recipients of something — sustained at home by their parents or by the state — rather than as adults who might get up and do something about it. // corpus L181 ("you're kind of treating them as though they're passive recipients of something"; the home/state alternatives from corpus L177)
+(2) [Young Are Adults Who Might Act]: The young are young adults who might get up and go and do something about this, other than sit and wait to be handed something. // corpus L181
+(3) [Adults Who Might Act Should Be Encouraged, Not Provided For]: Young adults who might get up and do something should be encouraged to do so rather than treated as passive recipients to be provided for. // implicit normative bridge; from "how do we encourage the young?" and "treats people as grown ups" (corpus L181, L185)
+-- {"from": [1, 2, 3], "scheme": "Practical bridge from diagnosis to treatment: if the recipients are adults capable of acting, the right response is encouragement, not provision"} --
+(4) [Encourage Rather Than Provide]: The young should be encouraged rather than provided for. // corpus L181
+
+// Grounds the map edge <Passive Recipients Objection> -> [No Social
+// Circumstances]: if the young should be encouraged rather than provided for,
+// the third way is not something to be provided through social circumstances
+// at all — the young can get up and do something about it themselves.
+// Contrary, not contradictory (see header note): Sutherland's concession that
+// the third way is desirable stands; what is attacked is his claim that its
+// provision is what our social circumstances lack.
+[Encourage Rather Than Provide]
+  -> [No Social Circumstances]

@@ -1,0 +1,50 @@
+/*
+  Logical reconstruction: <Board and Lodgings Precedent>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First reconstruction, no formalization (tier 2; informal coarse preferred).
+
+  Sutherland's answer to the chair's question (corpus L143-L145): Cameron's
+  plan to stop paying housing benefit to under-25s repeats, "in a sense", the
+  Thatcher-era abolition of the Board and Lodgings Allowance at the end of the
+  '80s — which "obviously saw a huge spike in rough sleeping", particularly
+  among young people (where Crisis and Centrepoint have their roots). So the
+  plan will not have the effect Cameron believes it will. The reasoning is an
+  argument from precedent: a similar measure had disastrous effects, so the
+  new measure will too.
+
+  Map edges grounded here:
+  - `<Board and Lodgings Precedent> -> [Cameron Under-25 Housing Benefit
+    Plan]`: declared below as the conclusion's attack on Cameron's claim
+    (relayed by the chair, corpus L143). The attack is on the belief Cameron
+    brings to the plan — that stopping the payments will improve the young
+    people's situation (independence rather than dependence on other people's
+    parents) — and the spike in rough sleeping contradicts that promise.
+    Defeasible rather than outright contradictory: Cameron's dependency claim
+    (housing benefit makes the young dependent on other people's parents) and
+    Sutherland's rough-sleeping prediction are both compatible with the
+    payments creating a certain kind of dependency; what clashes is Cameron's
+    presupposition that removing the benefit leaves the young better off, not
+    the dependency characterization itself.
+*/
+
+<Board and Lodgings Precedent> #sutherland
+{implicit_premises: [3, 4]}
+
+(1) [Board and Lodgings Abolition Precedent]: The abolition of the Board and Lodgings Allowance under Thatcher at the end of the '80s saw a huge spike in rough sleeping, particularly from young people. // corpus L145
+(2) [Cameron Plan Similar to Precedent]: Cameron's plan to stop paying housing benefit to under-25s is, in a sense, very similar to that abolition — both withdraw state support for young people living away from their parents. // corpus L145 ("he's very similar to the abolition of the Board and Lodgings Allowance"); the common feature made explicit
+(3) [Similar Measures Have Similar Effects]: A policy measure similar to a past measure will tend to have similar effects. // implicit analogical bridge
+(4) [Cameron Believes the Plan Improves the Young's Situation]: Cameron believes his plan will improve the situation of the young — make them independent rather than dependent. // implicit; from the plan framing relayed at corpus L143 and Sutherland's "the effect that I think Cameron believes that it will" (corpus L145)
+-- {"from": [1, 2, 3], "scheme": "Argument from precedent (analogy): a measure similar to one whose past effects are known will have similar effects"} --
+(5) [Plan Will Spike Rough Sleeping]: Cameron's plan to stop paying housing benefit to under-25s will likewise produce a spike in rough sleeping, particularly among young people. // corpus L145 ("So it's not going to have the effect that I think Cameron believes that it will", on the analogy of the '80s spike)
+-- {"from": [5, 4], "scheme": "Contrast with the sponsor's belief: an effect opposite in kind to the believed one defeats the belief"} --
+(6) [Plan Will Not Have Believed Effect]: Cameron's plan to stop paying housing benefit to under-25s will not have the effect Cameron believes it will. // corpus L145
+
+// Grounds the map edge <Board and Lodgings Precedent> -> [Cameron Under-25
+// Housing Benefit Plan] (against the belief Cameron brings to the plan,
+// presupposed by his claim relayed at corpus L143 that paying young people to
+// move out of their parents' home just makes them dependent on other people's
+// parents — so that stopping the payments will serve the young). Defeasible:
+// a spike in rough sleeping is contrary to the improvement Cameron expects,
+// not to every reading of his dependency characterization (see header note).
+[Plan Will Not Have Believed Effect]
+  -> [Cameron Under-25 Housing Benefit Plan]

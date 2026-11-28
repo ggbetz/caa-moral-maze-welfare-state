@@ -1,0 +1,649 @@
+---
+source: corpus/moral-maze-welfare-state-2012.md
+---
+- kind: section
+  id: S-front
+  title: Front Matter
+  summary: "Document title, broadcast details and speaker roster; paratext. Stays section-only: source boilerplate with no argumentative units (spec Scope of Annotations: such text is covered by sections)."
+  regex: '^# The Moral Maze, 27 June 2012'
+- kind: section
+  id: S-introduction
+  title: Introduction
+  summary: "Chair Michael Buerk frames the debate: Cameron's call for a radical rethink, the question of the welfare state's underlying principle, and the charge of perverse incentives, with the strivers/skivers juxtaposition as an echo of the deserving vs. undeserving poor distinction."
+  regex: '^## Introduction'
+  children:
+    - kind: claim
+      id: C-perverse-incentives
+      regex: 'David Cameron says it.s gone too far and provided perverse incentives.*?dependent on others\.'
+      labels: [Perverse Incentives Charge]
+- kind: section
+  id: S-panel-opening
+  title: Panel Opening Round
+  summary: "Opening position statements: Longley warns of stirred resentment and alleges a fundamental anthropological mistake; McElvoy calls for thoughtful reform to avoid the dependency trap; Malik distinguishes moral argument from moralising; Fox endorses innate industry but criticises welfarism's demoralising impact beyond a safety net."
+  regex: '^\*\*Clifford Longley:\*\* That worries me very much'
+  children:
+    - kind: claim
+      id: C-opening-resentment
+      regex: 'I see very great danger here of stirring up resentment.*?which civilization requires\.'
+      labels: [Resentment Endangers Solidarity]
+    - kind: claim
+      id: C-anthropological-mistake
+      regex: 'And there is what seems to be a fundamental anthropological mistake.*?bribe them into work\.'
+      labels: [Desire to Work Is Innate]
+    - kind: claim
+      id: C-mcelvoy-reform-trap
+      regex: 'Well I think the welfare state at its best, balances moral and practical.*?trap people in dependency as a way of life\.'
+      labels: [Reform Avoids Dependency Trap]
+    - kind: claim
+      id: C-malik-market-failure
+      regex: 'Well welfare is at heart an acknowledgment of the inadequacies of the market system, and an attempt to address them\.'
+    - kind: claim
+      id: C-moralising
+      regex: 'I think the current debate is about deflecting debate from those failures.*?they.re simply moralising\.'
+      labels: [Debate Is Moralising]
+    - kind: claim
+      id: C-fox-not-lazy
+      regex: 'I agree with Clifford actually, that people are not naturally lazy or feckless\.'
+      labels: [Desire to Work Is Innate]
+    - kind: claim
+      id: C-fox-beyond-safety-net
+      regex: 'But I think that the problem for me is that welfarism has gone far beyond a safety net.*?for a significant minority of society\.'
+      labels: [Welfarism Beyond Safety Net]
+    - kind: claim
+      id: C-fox-encourage-dependency
+      regex: 'And so consequently, we actually encourage people to become dependent on the state, and that actually is no good for anybody\.'
+      labels: [Welfarism Encourages Dependency]
+    - kind: claim
+      id: C-fox-demoralising-impact
+      regex: 'I.m not interested in Cameron making cuts, but I am interested in the demoralising impact of welfarism\.'
+      labels: [Welfarism Demoralises]
+- kind: section
+  id: S-bartholomew
+  title: "Witness: James Bartholomew"
+  summary: "First witness examination: James Bartholomew argues the welfare state is both safety net and trap and the cause of mass permanent unemployment, retreats under cross-examination to designing the best welfare state in the real world, and advocates compelling claimants to work; cross-examined by Malik and Longley."
+  regex: '^## Witness: James Bartholomew'
+  children:
+    - kind: section
+      id: S-trap-metaphor
+      title: Trap Metaphor
+      summary: "Bartholomew answers the chair's safety-net-or-trap question with the illustration of a mousetrap baited with stale cheese."
+      regex: '^\*\*Michael Buerk:\*\* Panel, thanks very much indeed'
+      children:
+        - kind: claim
+          id: C-safety-net-and-trap
+          regex: 'It is a safety net, but it is also very much a trap\..*?That.s how I regard it\.'
+          labels: [Welfare State Is a Trap]
+    - kind: section
+      id: S-malik-cross
+      title: Malik Cross-Examination
+      summary: "Malik cross-examines Bartholomew on abolition: the survival question for 2.5 million unemployed against fewer than 500,000 vacancies, and Bartholomew's rejoinder about utopian illusions and his claim that mass permanent unemployment exists only because of the welfare state."
+      regex: '^\*\*Kenan Malik:\*\* If it were politically possible'
+      children:
+        - kind: claim
+          id: C-abolish
+          regex: '^\*\*James Bartholomew:\*\* Yes\.$'
+          labels: [Abolish Welfare State]
+        - kind: argument
+          id: A-abolition-feasibility
+          regex: 'So there are currently 2\.5 million unemployed.*?how would those 2 million people survive\?'
+          attacks: [C-abolish]
+          labels: [Abolition Feasibility Objection]
+        - kind: argument
+          id: A-utopia-illusion
+          regex: 'It is the illusion that there is a utopia.*?that will cause no perverse results\.'
+          supports: [C-abolish]
+          labels: [Utopian Illusion Argument]
+        - kind: argument
+          id: A-welfare-causes-unemployment
+          regex: 'In the same way that in other countries.*?entirely because of the welfare state\.'
+          supports: [A-trap-abolition]
+          labels: [Welfare State Causes Mass Unemployment]
+    - kind: section
+      id: S-retreat-compulsion
+      title: Retreat from Abolition and Compulsion
+      summary: "Bartholomew concedes that abolition is not possible in the real world, reframes the aim as designing the best welfare state possible, and argues that since benefits have already been cut by inflation, people of working age on benefits should be compelled to work."
+      regex: '^\*\*Kenan Malik:\*\* You.re point is that you want to get rid'
+      children:
+        - kind: argument
+          id: A-trap-abolition
+          regex: '^\*\*James Bartholomew:\*\* No, you didn.t ask me that\..*?That is not the world we live in;'
+          supports: [C-abolish, C-safety-net-and-trap]
+          labels: [Trap Abolition Argument]
+        - kind: argument
+          id: A-realist-reframe
+          regex: 'in the real world, to get rid of the welfare state is not possible\..*?And that is a worthwhile ambition\.'
+          labels: [Realist Reframe Argument]
+          children:
+            - kind: claim
+              id: C-abolition-impossible
+              regex: 'in the real world, to get rid of the welfare state is not possible\..*?I totally accept that\.'
+              supports: [C-best-welfare-state]
+              labels: [Abolition Impossible in Real World]
+            - kind: claim
+              id: C-best-welfare-state
+              regex: 'The real question, as opposed to going out to theoretical.*?And that is a worthwhile ambition\.'
+              labels: [Best Welfare State in the Real World]
+        - kind: argument
+          id: A-compulsion-to-work
+          regex: 'Well one thing you may not be aware of.*?just to sit at home on benefits\.'
+          labels: [Compulsion to Work]
+    - kind: section
+      id: S-longley-cross
+      title: Longley Cross-Examination
+      summary: "Longley cross-examines on the duty to work and job availability: whether the desire to work is innate, whether people avoid work for marginal gain (answered with the Wisconsin evidence), and whether job availability rather than incentives drives unemployment."
+      regex: '^\*\*Michael Buerk:\*\* Clifford Longley\?\n\n\*\*Clifford Longley:\*\* People have a moral duty'
+      children:
+        - kind: claim
+          id: C-moral-duty
+          regex: 'People have a moral duty to work to support themselves'
+          supports: [C-recipients-work]
+          labels: [Moral Duty to Work]
+        - kind: claim
+          id: C-recipients-work
+          regex: 'I wouldn.t use the word .moral., but I think most people.*?should be willing to work, and should work\.'
+          supports: [A-compulsion-to-work]
+          labels: [Recipients Should Work]
+        - kind: claim
+          id: C-will-broken
+          regex: 'their will has been broken by unemployment, has it not\?'
+          labels: [Will Broken by Unemployment]
+        - kind: claim
+          id: C-blame-system
+          regex: 'I blame the political system that has created a trap for these people\.'
+          labels: [Blame the System]
+        - kind: argument
+          id: A-jobs-before-compulsion
+          regex: 'Isn.t the fundamental duty we have as a society.*?the opportunity to go and work\?'
+          labels: [Jobs Before Compulsion]
+          children:
+            - kind: claim
+              id: C-jobs-first
+              regex: 'Isn.t the fundamental duty we have as a society.*?the opportunity to go and work\?'
+              supports: [A-jobs-before-compulsion]
+              labels: [Jobs First Objection]
+        - kind: argument
+          id: A-provide-jobs
+          regex: 'Well there.s the rub.*?to provide jobs for these people to do\.'
+          supports: [C-jobs-first]
+          labels: [Government Should Provide Jobs]
+        - kind: argument
+          id: A-nature-suffices
+          regex: 'But doesn.t that undermine the whole argument that you make about incentives\?.*?then they.d go and do it\.'
+          labels: [Innate Industry Objection]
+          children:
+            - kind: claim
+              id: C-nature-suffices
+              regex: 'If people want to work, if it.s their nature to work, and if the work was there, then they.d go and do it\.'
+              supports: [A-nature-suffices]
+              labels: [If Nature Then Work]
+        - kind: argument
+          id: A-safety-net-persists
+          regex: 'Ah, but my position, being realistic.*?you must require them to work\.'
+          supports: [A-compulsion-to-work]
+          labels: [Safety Net Persistence Argument]
+        - kind: claim
+          id: C-doubt-incentive-cases
+          regex: 'See I.m not sure these people exist.*?giving up their job and living at home\.'
+          attacks: [A-one-pound-more]
+          labels: [Doubt Incentive Cases]
+        - kind: argument
+          id: A-wisconsin-evidence
+          regex: 'it.s not a problem making a penny more.*?reduction in welfare roles of up to 90%\.'
+          attacks: [C-doubt-incentive-cases]
+          supports: [A-compulsion-to-work]
+          labels: [Wisconsin Evidence]
+        - kind: claim
+          id: C-compulsion-not-incentive
+          regex: 'It.s not incentives it.s compulsion; it.s requirement\.'
+          supports: [A-compulsion-to-work]
+          labels: [Compulsion Not Incentive]
+        - kind: claim
+          id: C-innate-desire
+          regex: 'Aren.t incentives and compulsions irrelevant\..*?the relationships that go with work\.'
+          supports: [A-nature-suffices]
+          labels: [Desire to Work Is Innate]
+        - kind: claim
+          id: C-innateness-open
+          regex: 'I don.t know whether it is innate or not.*?I.m not sure it is\.'
+          labels: [Innateness Open]
+        - kind: argument
+          id: A-one-pound-more
+          regex: 'Well it.s certainly the case that people can be tempted out of work.*?if you.d otherwise be penniless\.'
+          attacks: [C-nature-suffices]
+          labels: [One Pound More]
+        - kind: claim
+          id: C-urge-overwhelming
+          regex: 'But the urge to get a job, I.m saying, is overwhelming\.'
+          attacks: [A-one-pound-more]
+          labels: [Urge to Work Is Overwhelming]
+        - kind: claim
+          id: C-urge-not-overwhelming
+          regex: 'It.s not overwhelming; it.s obvious it.s not overwhelming\..*?but not overwhelming\.'
+          attacks: [C-urge-overwhelming]
+          labels: [Urge Not Overwhelming]
+        - kind: claim
+          id: C-twice-as-many-jobs
+          regex: 'If there were twice as many jobs available than there are now, unemployment would fall drastically\.'
+          labels: [Twice as Many Jobs Would Cut Unemployment]
+        - kind: claim
+          id: C-curves-move
+          regex: 'It does happen; you can see the curves moving together.*?They go up, they go down\.'
+          supports: [C-twice-as-many-jobs]
+          labels: [Jobs-Unemployment Curves]
+        - kind: claim
+          id: C-short-term-only
+          regex: 'Oh yes, there.s a short-term relationship, but no necessarily a long term one\.'
+          attacks: [C-twice-as-many-jobs]
+          labels: [Short-Term Relationship Only]
+- kind: section
+  id: S-sutherland
+  title: "Witness: Romin Sutherland"
+  summary: "Second witness examination: Romin Sutherland on housing benefit — Cameron's under-25 plan compared to Thatcher's board-and-lodgings abolition and the resulting rough sleeping, conditionality and desert under McElvoy's cross-examination, Sutherland's question whether punitive welfare entrenches poverty, and Fox on structural barriers and hidden homelessness."
+  regex: '^## Witness: Romin Sutherland'
+  children:
+    - kind: section
+      id: S-suth-housing
+      title: Housing Benefit Precedent
+      summary: "Chair Michael Buerk puts Cameron's under-25 objection to Romin Sutherland; Sutherland answers with the historical precedent of Thatcher's abolition of the Board and Lodgings Allowance, which produced a spike in rough sleeping."
+      regex: '^\*\*Michael Buerk:\*\* James Bartholomew, thank you very much indeed\. Next witness is Romin Sutherland'
+      children:
+        - kind: argument
+          id: A-board-lodgings
+          regex: 'Well I think it clearly shows that Cameron hasn.t learnt any lesson from the past\..*?believes that it will\.'
+          labels: [Board and Lodgings Precedent]
+    - kind: section
+      id: S-suth-desert
+      title: Contributory Principle and Desert
+      summary: "Anne McElvoy cross-examines on conditionality and just desert; Romin Sutherland proposes re-introducing a contributory principle (French model), and answers her desert and pound-in/pound-out points with the social-goods argument (low homelessness and crime as indirect returns to taxpayers)."
+      regex: '^\*\*Michael Buerk:\*\* Anne McElvoy\?\n\n\*\*Anne McElvoy:\*\* So what sort of conditionality'
+      children:
+        - kind: argument
+          id: A-contributory-principle
+          regex: 'I think there.s certainly an argument to look at re-introducing a contributory principle.*?at 70%\.'
+          labels: [Contributory Principle Proposal]
+        - kind: claim
+          id: C-just-desert
+          regex: 'But a contributory principle also means that an idea of desert\..*?some people then kick up about it\.'
+          supports: [A-contributory-principle]
+          labels: [Just Desert Claim]
+        - kind: argument
+          id: A-social-goods
+          regex: 'True, but I think it takes a very simple view.*?taxpayers get back from the welfare state\.'
+          labels: [Social Goods Argument]
+    - kind: section
+      id: S-suth-entrench
+      title: Entrenchment Question
+      summary: "Romin Sutherland picks up the demoralisation theme and poses his own two-part question: whether a punitive, carrot-and-stick welfare state can break the perceived cycle of poverty, or whether it would further entrench poverty."
+      regex: '^\*\*Anne McElvoy:\*\* But then I don.t quite understand what your real criticism is'
+      children:
+        - kind: argument
+          id: A-entrenchment-question
+          regex: 'I.m not sure how to answer that\..*?carrot and a stick approach to welfare state actually solve them\?'
+          labels: [Entrenchment Question]
+    - kind: section
+      id: S-suth-welfare-to-work
+      title: Welfare to Work and the Exploitation Floor
+      summary: "Anne McElvoy presses the welfare-to-work alternative; Romin Sutherland concedes that welfare-to-work creates a dependency on work rather than on welfare, but argues that low-paid work with poor conditions is harmful, drawing an exploitation floor below acceptable jobs."
+      regex: '^\*\*Anne McElvoy:\*\* But I don.t know what you.re solution would be'
+      children:
+        - kind: claim
+          id: C-work-not-dependency
+          regex: 'Certainly I think .welfare to work. .*?It creates a dependency on work\.'
+          labels: [Dependency on Work]
+        - kind: claim
+          id: C-low-pay-harm
+          regex: 'If it.s low paid\..*?then certainly I think it is\.'
+          attacks: [C-work-not-dependency]
+          labels: [Low-Pay Harm]
+        - kind: claim
+          id: C-exploitation-floor
+          regex: 'No\. I think obviously there is a minimum.*?Beyond which it turns into outright exploitation'
+          supports: [C-low-pay-harm]
+          labels: [Exploitation Floor]
+    - kind: section
+      id: S-suth-fox
+      title: "Fox Cross-Examination: Third Way and Hidden Homelessness"
+      summary: "Claire Fox challenges Romin Sutherland's demoralisation framing with a third-way appeal to young people's agency; Sutherland cites structural barriers to work, Fox answers with the entitlement critique and charges that the destitution warning is overstated; Sutherland re-poses the hidden-homelessness question and answers with the troubled-families case."
+      regex: '^\*\*Michael Buerk:\*\* Claire Fox\?\n\n\*\*Claire Fox:\*\* One of my concerns'
+      children:
+        - kind: claim
+          id: C-third-way
+          regex: 'One of my concerns is this demoralisation question\..*?see a third way, an alternative to that\?'
+          labels: [Third Way Encouragement]
+        - kind: claim
+          id: C-social-circumstances
+          regex: 'I really genuinely think we do; I just don.t think that we have the social circumstances to provide that for our young people\.'
+          labels: [No Social Circumstances]
+        - kind: argument
+          id: A-passive-recipients
+          regex: 'Now you.re saying .Provide that for our young people.*?sit and wait to be handed something\.'
+          attacks: [C-social-circumstances]
+          labels: [Passive Recipients Objection]
+        - kind: argument
+          id: A-structural-barriers
+          regex: 'Well I think what we need to look at is we need to look at other ways of incentivising.*?There.s no free education, there.s no affordable housing\.'
+          attacks: [A-passive-recipients]
+          labels: [Structural Barriers to Work]
+        - kind: argument
+          id: A-entitlement-critique
+          regex: 'Come on\. Come on, come on\..*?That.s not good, is it\?'
+          attacks: [A-structural-barriers]
+          labels: [Entitlement Critique]
+        - kind: claim
+          id: C-blame-government
+          regex: 'Well it sort of goes back to the hypothetical couple.*?not addressing the underlying social policy issues\.'
+          attacks: [A-entitlement-critique]
+          labels: [Blame Government Not the Young]
+        - kind: claim
+          id: C-destitution-overstated
+          regex: 'people start saying .If we don.t give more benefits.*?I think that.s overstating it\.'
+          attacks: [C-abolition-hidden-homelessness]
+          labels: [Destitution Overstated]
+        - kind: claim
+          id: C-garret-coping
+          regex: 'Sorry, sorry\. No, I do apologise\. Are you not overstating your case.*?but I.ll get by\.'
+          attacks: [C-abolition-hidden-homelessness]
+          labels: [Garret Coping Objection]
+        - kind: claim
+          id: C-abolition-hidden-homelessness
+          regex: 'Will abolishing housing benefit for under 25s lead to homelessness\?.*?sofa surfing, staying with the wrong people\.'
+          supports: [C-blame-government]
+          labels: [Abolition Causes Hidden Homelessness]
+        - kind: argument
+          id: A-troubled-families
+          regex: 'Well you have to ask yourself, .Who are those mates\?.*?no support for them\?'
+          supports: [C-abolition-hidden-homelessness]
+          labels: [Troubled Families Argument]
+- kind: section
+  id: S-obrien
+  title: "Witness: Neil O'Brien"
+  summary: "Third witness examination: Neil O'Brien on moving toward a contributory, desert-based system (Beveridge's two-tier design), the fourth-child objection to the deserving/undeserving division, his rejection of scrounger labels with the DWP survey evidence, and workfare and conditionality under Malik's cross-examination."
+  regex: '^## Witness: Neil O.Brien'
+  children:
+    - kind: section
+      id: S-obrien-contributory
+      title: Need, Desert and the Contributory Principle
+      summary: "Chair Michael Buerk asks Neil O'Brien whether the welfare state should be about need or desert; O'Brien argues for moving toward desert, citing the international contrast with contributory unemployment insurance and Beveridge's never-implemented two-tier design."
+      regex: '^\*\*Michael Buerk:\*\* Our next witness is Neil O.Brien'
+      children:
+        - kind: claim
+          id: C-deserve-both
+          regex: 'Well it should be about a bit of both, but I think we should move towards a system which is more based on what you deserve\.'
+          labels: [Move Toward Desert-Based System]
+        - kind: argument
+          id: A-contributory-comparison
+          regex: 'Britain actually is quite unusual internationally.*?never properly put that into operation\.'
+          supports: [C-deserve-both]
+          labels: [Beveridge Two-Tier Design]
+    - kind: section
+      id: S-obrien-fourth-child
+      title: Fourth Child Objection
+      summary: "Clifford Longley presses the fourth-child problem for the deserving/undeserving division; Neil O'Brien replies that these labels are unhelpful and the real question is incentives, and Longley counters that there is still a substantial element of blame."
+      regex: '^\*\*Michael Buerk:\*\* Clifford Longley\?\n\n\*\*Clifford Longley:\*\* If we.re returning'
+      children:
+        - kind: claim
+          id: C-fourth-child
+          regex: 'If we.re returning to the notion of the deserving and the undeserving poor.*?Are they undeserving\?'
+          labels: [Fourth Child Objection]
+        - kind: argument
+          id: A-incentives-over-labels
+          regex: 'I don.t think these terms .deserving. or .undeserving. are particularly helpful\..*?reducing unemployment\.'
+          attacks: [C-fourth-child]
+          labels: [Incentives Over Labels]
+        - kind: claim
+          id: C-substantial-blame
+          regex: 'Isn.t the truth that there.s quite a substantial element of blame.*?even if you don.t accept the term\?'
+          attacks: [A-incentives-over-labels]
+          labels: [Substantial Blame Claim]
+    - kind: section
+      id: S-obrien-survey
+      title: DWP Survey and the Paternalist Turn
+      summary: "Neil O'Brien concedes partial blame with the DWP survey (about 30% of claimants with attitudinal problems) while rejecting the scrounger label; Clifford Longley endorses the demoralised framing ('done to them, not done by them'), and O'Brien illustrates with the Tesco anecdote why a more paternalist system is needed."
+      regex: '^\*\*Neil O.Brien:\*\* Yes, I would accept that in the media'
+      children:
+        - kind: argument
+          id: A-dwp-survey
+          regex: 'Yes, I would accept that in the media there is quite a lot of blame.*?not just call them .scroungers.\.'
+          attacks: [C-substantial-blame]
+          labels: [DWP Survey 30 Percent]
+        - kind: claim
+          id: C-done-to-not-by
+          regex: 'I like what you said about them being somehow or another demoralised and broken.*?It.s been done to them, not done by them\.'
+          supports: [A-dwp-survey]
+          labels: [Done To Not By]
+        - kind: argument
+          id: A-paternalism
+          regex: 'I think about someone who I met a couple of years ago.*?how to get on in life\.'
+          supports: [A-dwp-survey]
+          labels: [Paternalism Argument]
+    - kind: section
+      id: S-obrien-transfer
+      title: Wealth Transfer and the Workless Count
+      summary: "Clifford Longley charges that blaming the poor justifies a massive transfer of wealth from poor to rich and young to old; Neil O'Brien denies the transfer, citing about 5 million effectively workless even through the boom, and calls for a more activating welfare state."
+      regex: '^\*\*Clifford Longley:\*\* Sorry to interrupt your train of thought'
+      children:
+        - kind: claim
+          id: C-wealth-transfer
+          regex: 'Isn.t the reality that in the last ten or twenty years.*?by blaming the poor for their position\?'
+          attacks: [A-paternalism]
+          labels: [Wealth Transfer Objection]
+        - kind: argument
+          id: A-five-million-workless
+          regex: 'No, I think what.s happened is, there.s been a huge and permanent increase in the number of people who are unemployed\..*?get those people into work\.'
+          attacks: [C-wealth-transfer]
+          labels: [Five Million Workless]
+    - kind: section
+      id: S-obrien-malik
+      title: "Malik Cross-Examination: Jobs, Workfare and Low Pay"
+      summary: "Kenan Malik cross-examines Neil O'Brien: work incentives presuppose proper jobs at proper wages; O'Brien answers with the conditionality argument (80% public support, 90% US benefit reduction); Malik objects that those are low-paid part-time jobs and that two million on working tax credit refute the disincentive claim; O'Brien defends the fairness of taking any job and proposes restructuring tax credits toward work."
+      regex: '^\*\*Michael Buerk:\*\* Kenan Malik\?\n\n\*\*Kenan Malik:\*\* You.re suggesting'
+      children:
+        - kind: argument
+          id: A-jobs-first-malik
+          regex: 'But if you wanted to pay to work and to create a culture of work, might it not be useful to have work in the first place\?.*?proper jobs at proper wages in the first place\?'
+          attacks: [A-five-million-workless]
+          labels: [Proper Jobs Presupposition]
+        - kind: argument
+          id: A-conditionality
+          regex: 'That.s certainly true\..*?barely begun to explore in the UK system\.'
+          supports: [A-five-million-workless]
+          labels: [Conditionality Argument]
+          children:
+            - kind: claim
+              id: C-ninety-percent
+              regex: 'In one of the US states that went the furthest in this in diverting people from being on welfare, they managed at one point to reduce the number of people on benefits by 90%\.'
+              supports: [A-conditionality]
+              labels: [US Ninety Percent Reduction]
+        - kind: claim
+          id: C-low-paid-immoral
+          regex: 'Except that when it reduces by 90%- what you meant is that they were all in low paid, part time jobs\..*?how people should look at work\.'
+          attacks: [A-conditionality]
+          labels: [Low-Paid Workfare Immoral]
+        - kind: argument
+          id: A-fairness-any-job
+          regex: 'So there.s two questions here\..*?other people you don.t even know\.'
+          attacks: [C-low-paid-immoral]
+          labels: [Fairness of Any Job]
+        - kind: argument
+          id: A-tax-credit-in-work
+          regex: 'But people do take those jobs\..*?in order to top them up\?'
+          attacks: [A-five-million-workless]
+          labels: [Working Tax Credit Counterexample]
+        - kind: argument
+          id: A-tax-credit-restructure
+          regex: 'It does work up to a point insofar as we know that the introduction of tax credits did move some groups.*?less for not working and more for going into work, and supporting those people who are trying hard on low wages, and who we want to see succeed\.'
+          attacks: [A-tax-credit-in-work]
+          labels: [Tax Credit Restructure]
+- kind: section
+  id: S-jones
+  title: "Witness: Owen Jones"
+  summary: "Fourth witness examination: Owen Jones on the triple crisis — housing shortage, low wages and deindustrialisation — as the structural cause of benefit growth, with Fox on self-reliance and job availability (Merthyr Tydfil, Royal Mail) and McElvoy on housing benefit dependency (93% of new claimants in working households)."
+  regex: '^## Witness: Owen Jones'
+  children:
+    - kind: section
+      id: S-jones-triple-crisis
+      title: Jones Triple Crisis
+      summary: "Chair introduces the last witness; Jones (witness) concedes that welfare spending is too high but attributes it to a triple crisis — a housing crisis, a low-wages crisis subsidised by tax credits, and an unemployment crisis from deindustrialisation — rather than to laziness."
+      regex: '^\*\*Michael Buerk:\*\* Neil O.Brien, thanks very much indeed'
+      children:
+        - kind: argument
+          id: A-triple-crisis
+          regex: '^\*\*Owen Jones:\*\* Well, there.s certainly a point.*?disappearance of skilled, middle-income jobs\.'
+          labels: [Triple Crisis Argument]
+          children:
+            - kind: claim
+              id: C-welfare-too-high
+              regex: 'there.s certainly a point that welfare spending in this country is too high'
+              labels: [Welfare Spending Too High]
+    - kind: section
+      id: S-jones-fox-cross
+      title: Fox Cross-Examination
+      summary: "Fox (panel) presses her demoralisation claim — that welfarism has sapped working-class self-reliance; Jones (witness) replies that benefit growth tracks the disappearance of skilled jobs and the failure to build social housing (23 jobseekers per vacancy), that there are no jobs to take (Merthyr Tydfil; nine jobseekers per Cardiff vacancy), and that the Royal Mail Christmas scheme shows young people desperate for work rather than entitled."
+      regex: '^\*\*Claire Fox:\*\* There.s historically been some resistance'
+      children:
+        - kind: claim
+          id: C-exploit-tensions
+          regex: '^\*\*Owen Jones:\*\* Oh absolutely.*?sporadic unemployment\.'
+          labels: [Solidarity Objection]
+        - kind: claim
+          id: C-self-reliance-sapped
+          regex: 'sapped away at, chipped away at by the growth of welfarsim\?'
+          labels: [Welfarism Demoralises]
+        - kind: argument
+          id: A-jobs-vanished
+          regex: '^\*\*Owen Jones:\*\* No I don.t, because.*?Take Glasgow-'
+          labels: [Triple Crisis Argument]
+        - kind: argument
+          id: A-no-jobs-available
+          regex: '^\*\*Owen Jones:\*\* Well because you.re making the presumption.*?look after their children\?'
+          attacks: [C-self-reliance-sapped]
+          labels: [No Jobs To Take Objection]
+        - kind: claim
+          id: C-entitlement-assertion
+          regex: 'Are you seriously telling me that young people do not have a sense of entitlement from the state, rather than a sense of self-reliance\?'
+          labels: [Sense of Entitlement]
+        - kind: argument
+          id: A-royal-mail-evidence
+          regex: '^\*\*Owen Jones:\*\* No they don.t.*?evidence for your assertions, Claire\.'
+          attacks: [C-entitlement-assertion]
+          labels: [Royal Mail Evidence]
+    - kind: section
+      id: S-jones-mcelvoy-cross
+      title: McElvoy Cross-Examination
+      summary: "McElvoy (panel) advances her housing-benefit dependency objection — incentives inherent in housing benefit from an early age, a dependency passed on to children; Jones (witness) answers structurally: 93% of new claimants are in working households, the benefit goes to landlords charging extortionate rents, 5 million languish on social-housing waiting lists, claiming is justified under current conditions, and building housing would replace the spending."
+      regex: '^\*\*Anne McElvoy:\*\* Do you accept that there are incentives'
+      children:
+        - kind: claim
+          id: C-hb-dependency
+          regex: '^\*\*Anne McElvoy:\*\* Do you accept that there are incentives.*?in itself do you think that there is a danger there\?'
+          labels: [Housing Benefit Dependency]
+        - kind: argument
+          id: A-hb-working-households
+          regex: '^\*\*Owen Jones:\*\* Well I.ve made it clear; housing benefit.*?social housing waiting lists\.'
+          attacks: [C-hb-dependency]
+          labels: [Housing Benefit Structural Argument]
+        - kind: claim
+          id: C-hb-landlords
+          regex: '^\*\*Owen Jones:\*\* No\. You.ve completely misunderstood the point of housing benefit.*?charging extortionate rents because of soaring-'
+          supports: [A-hb-working-households]
+          labels: [Housing Benefit Goes to Landlords]
+        - kind: claim
+          id: C-claiming-hb-justified
+          regex: '^\*\*Owen Jones:\*\* At this current time.*?that.s not their fault\.'
+          labels: [Claiming Housing Benefit Justified]
+        - kind: argument
+          id: A-build-housing-instead
+          regex: '^\*\*Owen Jones:\*\* This again comes down.*?when they can.t afford to pay their rent\.'
+          attacks: [C-hb-dependency]
+          labels: [Build Housing Instead]
+- kind: section
+  id: S-panel-review
+  title: Panel Review Round
+  summary: "Recapitulation and closing statements: common ground in moral seriousness with disagreement on fault and remedy (Longley), the feckless-scroungers Aunt Sally (Fox), conditionality and internal failure revisited, the low-pay subsidy objection (Malik), and the children of the undeserved (Longley's knock-down argument, Fox's thought experiment, McElvoy)."
+  regex: '^## Panel discussion'
+  children:
+    - kind: section
+      id: S-panel-common
+      title: Panel Common Ground
+      summary: "Longley (panel) recapitulates: the right-wing witnesses share a germ of compassion and recognise that non-participation is a serious moral issue; the disagreement is over fault and remedy."
+      regex: '^\*\*Clifford Longley:\*\* I was more sympathetic to him'
+      children:
+        - kind: claim
+          id: C-common-ground
+          regex: '^\*\*Clifford Longley:\*\* I was more sympathetic to him.*?that fundamental issue\.'
+          labels: [Common Moral Seriousness]
+    - kind: section
+      id: S-panel-aunt-sally
+      title: Aunt Sally and Welfarism Impact
+      summary: "Fox (panel) calls the feckless-scroungers picture an 'Aunt Sally' and urges serious discussion of welfarism's impact, invoking O'Brien's sofa example; Longley (panel) presses her on the housing-market distortion, and Fox answers she campaigns for more housing."
+      regex: '^\*\*Claire Fox:\*\* I think it.s interesting that Clifford was swayed'
+      children:
+        - kind: claim
+          id: C-impact-welfarism
+          regex: 'there has to be a serious discussion about the impact of welfarism.*?that.s what you want\.'
+          supports: [C-self-reliance-sapped]
+          labels: [Welfarism Impact Discussion]
+        - kind: claim
+          id: C-fox-more-housing
+          regex: '^\*\*Claire Fox:\*\* Yes, I.m a campaigner for more housing.*?I want more housing, that.s fine\.'
+          labels: [Build More Housing]
+    - kind: section
+      id: S-panel-conditionality
+      title: Conditionality Revisited
+      summary: "Buerk recalls the conditionality dispute; Fox (panel) argues compulsion presumes unwillingness to work and transforms the moral issue into an internal failure; McElvoy (panel) objects that some internal failure exists (parable of the talents); Fox replies that young people have become passively dependent, citing the riots."
+      regex: '^\*\*Michael Buerk:\*\* Can we get back to that other focus'
+      children:
+        - kind: argument
+          id: A-compulsion-presumes
+          regex: '^\*\*Claire Fox:\*\* The problem with compelling people to work.*?an internal failure to do that\. If-'
+          attacks: [A-compulsion-to-work]
+          labels: [Compulsion Presumes Unwillingness]
+        - kind: claim
+          id: C-internal-failure
+          regex: '^\*\*Anne McElvoy:\*\* But there is an internal failure in some cases.*?deliver the revolution tomorrow\.'
+          attacks: [A-compulsion-presumes]
+          labels: [Internal Failure Exists]
+        - kind: argument
+          id: A-dependency-evidence
+          regex: '^\*\*Claire Fox:\*\* Well this is one thing I wanted to suggest.*?and you.re covering it up\.'
+          supports: [C-self-reliance-sapped]
+          labels: [Passive Dependence Evidence]
+    - kind: section
+      id: S-panel-any-job
+      title: Any-Job Morality and Low-Pay Subsidy
+      summary: "Buerk asks whether refusing any-but-a-decent-job is a moral position; Malik (panel) says taking any job at any wage is immoral because benefits subsidise employers who refuse decent wages; McElvoy (panel) counters with the household-level disincentive and calls it a moral decision about what welfare is for."
+      regex: '^\*\*Michael Buerk:\*\* Kenan, can I just get to that particular point'
+      children:
+        - kind: claim
+          id: C-any-job-immoral
+          regex: '^\*\*Kenan Malik:\*\* No\. I think the idea that people should take any job at any wages, any conditions is an immoral position to take\.'
+          labels: [Any-Job Immoral]
+        - kind: argument
+          id: A-low-pay-subsidy
+          regex: '^\*\*Kenan Malik:\*\* And the point is that people on minimum wage.*?it builds your character\.'
+          supports: [C-any-job-immoral]
+          labels: [Low-Pay Subsidy Objection]
+        - kind: claim
+          id: C-hb-household-disincentive
+          regex: '^\*\*Anne McElvoy:\*\* Yes, but you don.t have another system that works better.*?what you think welfare is about\.'
+          supports: [C-hb-dependency]
+          labels: [Household Disincentive]
+    - kind: section
+      id: S-panel-children
+      title: The Children of the Deserving
+      summary: "Buerk forces the innocent-casualties point: incentivising claimants hurts their children; Longley (panel) calls this the knock-down argument and rejects dividing the population into deserving and undeserving; Fox offers the thought experiment of letting the young fend for themselves; McElvoy (panel) agrees the point is good but locates the issue in the broader circumstances of having children."
+      regex: '^\*\*Michael Buerk:\*\* Claire, can I just interrupt'
+      children:
+        - kind: claim
+          id: C-knock-down
+          regex: '^\*\*Clifford Longley:\*\* Cameron.s fourth child, as it were.*?too many people included in those categories\.'
+          labels: [Too Many Deserving Categories]
+        - kind: claim
+          id: C-circumstances-children
+          regex: '^\*\*Anne McElvoy:\*\* I think it.s a very good point.*?get to the nub of\.'
+          labels: [Circumstances of Having Children]
+- kind: section
+  id: S-source
+  title: Source Metadata
+  summary: "Source metadata: transcription provenance and error warning; paratext. Stays section-only: source boilerplate with no argumentative units (spec Scope of Annotations: such text is covered by sections)."
+  regex: '^## Source'

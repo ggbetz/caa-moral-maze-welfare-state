@@ -1,0 +1,49 @@
+/*
+  Logical reconstruction: <Contributory Principle Proposal>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First reconstruction, informal coarse (R2 batch 3, no formalization).
+
+  Sutherland's design proposal (corpus L151, answering McElvoy's conditionality
+  question of L149): people move in and out of work over a life course, so a
+  contributory principle on the French model — 70% of the previous wage for a
+  limited period — fits them, provides an incentive, and makes people feel they
+  get back what they put in. McElvoy adds the desert point (L153), which
+  Sutherland accepts ("True, but ...", L155) while rejecting her simple
+  pound-in pound-out ledger (criticised in <Social Goods Argument>).
+
+  Map edges grounded here:
+  - `[Move Toward Desert-Based System] <+ <Contributory Principle Proposal>`:
+    declared below. Support, not entailment: reintroducing a contributory
+    principle moves the system toward paying in and getting out — the
+    unemployment-insurance design O'Brien urges (corpus L209) — but
+    O'Brien's "a bit of both" allows need-based elements alongside, so the
+    proposal does not strictly entail the move.
+  - `[Just Desert Claim] +> <Contributory Principle Proposal>`: grounded by
+    premise-sharing — McElvoy's desert claim (corpus L153) enters below as
+    premise (5) under its map label. Sutherland's "True" (corpus L155) makes
+    the cross-witness premise attributable to the proposal.
+*/
+
+<Contributory Principle Proposal> #sutherland
+{implicit_premises: [6]}
+
+(1) [Life Course Work Mobility]: People move, over a life course, in and out of work. // corpus L151
+(2) [French Contributory Design]: Under the French system, if you lose your job you get 70% of your previous wage for a limited period. // corpus L151
+-- {"from": [1, 2], "scheme": "Fit between scheme and population: a benefit tied to the work record matches lives that move in and out of work"} --
+(3) [Contributory Suits Life-Course Mobility]: A contributory principle on the French model suits a population that moves in and out of work over a life course. // implicit generalisation of corpus L151
+(4) [Contributory Incentive and Reciprocity]: For people who move in and out of work, such a principle in effect provides an incentive and makes people feel like they are getting back what they put in. // corpus L151
+(5) [Just Desert Claim]: A contributory principle also brings with it an idea of desert, which the current welfare state lacks. // corpus L153 (McElvoy), accepted by Sutherland ("True, but ...", corpus L155)
+(6) [Desert and Reciprocity Justify Reintroduction]: A principle that suits life-course work mobility, provides an incentive, restores the sense of getting back what one puts in, and carries an idea of desert the current system lacks should be reintroduced into welfare. // implicit normative bridge
+-- {"from": [3, 4, 5, 6], "scheme": "Practical syllogism: design features that jointly commend a principle"} --
+(7) [Contributory Principle Reintroduction]: A French-style contributory principle — 70% of the previous wage for a limited period — should be reintroduced into welfare. // corpus L151
+
+// Grounds the map edge [Move Toward Desert-Based System] <+ <Contributory
+// Principle Proposal> (see header note): a contributory system is one more
+// based on what you deserve — what you have paid in is what you get out — so
+// reintroducing it is a step of the move O'Brien calls for (corpus L209).
+// Support, not entailment (see header note).
+[Contributory Principle Reintroduction]
+  +> [Move Toward Desert-Based System]
+
+// The map edge [Just Desert Claim] +> <Contributory Principle Proposal> is
+// grounded by premise-sharing: (5) is the map claim, unchanged.

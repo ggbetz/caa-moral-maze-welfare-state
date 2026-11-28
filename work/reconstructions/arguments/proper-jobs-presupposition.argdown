@@ -1,0 +1,44 @@
+/*
+  Logical reconstruction: <Proper Jobs Presupposition>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First reconstruction, no formalization (M5: not a selected key argument).
+  This reconstructs Malik's cross-examination of O'Brien (corpus L235). It is
+  the incentives-side twin of Longley's <Jobs Before Compulsion>: both object
+  that a get-people-into-work policy presupposes the very jobs it takes for
+  granted — Longley against compulsion, Malik against incentive policy.
+  Map edge grounded here:
+  - `<Five Million Workless> <- <Proper Jobs Presupposition>`: declared below
+    as [Proper Jobs Before Incentive Policy] -> [Widespread Worklessness
+    Calls for Activation], against premise (4) of <Five Million Workless>.
+    Reconstruction judgment (flagged): the relation is contrary, not
+    contradictory. O'Brien himself grants the presupposition point ("That's
+    certainly true", corpus L237) while keeping a qualified activation
+    agenda, so the two claims could be held together in the abstract; the
+    conflict is over what the actual situation — in which proper jobs at
+    proper wages cannot simply be created (O'Brien, corpus L237: politicians
+    "can't" snap their fingers and create millions of jobs) — calls for
+    first. Premise (4) prescribes activation "aimed at moving those people
+    into work"; Malik denies that incentive policy can do that before proper
+    jobs exist, so the prescription loses the condition of its usefulness.
+*/
+
+<Proper Jobs Presupposition> #malik
+{implicit_premises: [3]}
+
+(1) [Incentive Proposal Under Debate]: The proposal under debate is to provide incentives to get people off welfare into work — paying people to work and creating a culture of work. // corpus L235
+(2) [Incentives Useless Without Proper Jobs]: Paying people to work and creating a culture of work is useful for getting people off welfare into work only if there is work in the first place — proper jobs at proper wages. // corpus L235
+(3) [Presupposition Must Be Secured First]: A policy whose usefulness for getting people into work presupposes that proper jobs at proper wages exist does not answer the problem of people being out of work before the existence of such jobs is secured; what the situation calls for then is the work itself. // implicit normative bridge: Malik's rhetorical question ("might it not be useful to have work in the first place?", corpus L235) implies that the existence of proper jobs, not incentive policy, is what has to come first
+-- {"from": [1, 2, 3], "scheme": "Presupposition challenge: the remedy's usefulness (2) is conditional on the work whose existence the proposal takes for granted (1), so the condition must be secured first (3)"} --
+(4) [Proper Jobs Before Incentive Policy]: Incentive policy — paying people to work and creating a culture of work — presupposes that there is work in the first place, proper jobs at proper wages; in the actual situation, in which the existence of such jobs cannot simply be brought about, the workless situation calls for proper jobs at proper wages before it can be answered by making the benefit system activating through incentives. // corpus L235
+
+// Grounds the map edge <Five Million Workless> <- <Proper Jobs Presupposition>
+// against premise (4) [Widespread Worklessness Calls for Activation] (see
+// header note). Premise (4) prescribes that a widespread workless population
+// calls for making the benefit system activating, aimed at moving those
+// people into work; the conclusion denies that incentive policy can move
+// them into work before proper jobs at proper wages exist, so the situation
+// calls for the jobs, not for the incentive policy. Contrary, not
+// contradictory: O'Brien grants the presupposition while keeping a qualified
+// activation agenda (corpus L237).
+[Proper Jobs Before Incentive Policy]
+  -> [Widespread Worklessness Calls for Activation]

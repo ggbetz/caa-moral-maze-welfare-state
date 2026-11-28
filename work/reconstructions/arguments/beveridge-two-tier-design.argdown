@@ -1,0 +1,28 @@
+/*
+  Logical reconstruction: <Beveridge Two-Tier Design>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First reconstruction, informal coarse (R2 batch 4, no formalization).
+
+  O'Brien's answer (corpus L209) to the chair's need-or-desert question: the
+  welfare state should be about a bit of both, but should move toward desert.
+  His reason is comparative-historical: Britain has drifted further from the
+  contributory system Beveridge designed — a two-tier system in which what you
+  have paid in is what you get out — than any other industrialised country, so
+  the desert element that design embodied should be restored.
+
+  Map edge grounded here:
+  - `<Beveridge Two-Tier Design> +> [Move Toward Desert-Based System]`: the
+    final conclusion (5) is the map claim itself (same title, same statement),
+    so the support edge is grounded by the same statement.
+*/
+
+<Beveridge Two-Tier Design> #obrien
+{implicit_premises: [3]}
+
+(1) [International Contributory Contrast]: Britain has moved further away than any industrialised country from a contributory system in which what you have paid in is what you get out; in most other countries there is something like unemployment insurance, so that if you have become unemployed and have paid in in the past, you get a more generous rate of benefits than people who have not paid in. // corpus L209
+(2) [Beveridge Two-Tier Intention]: That contributory arrangement — a two-tier system in which what you have paid in is what you get out — is what William Beveridge wanted when he was designing the welfare state and the way our system was supposed to work, but Britain never properly put it into operation. // corpus L209
+(3) [Contribution Tracks Desert]: A system in which what you get out reflects what you have paid in is, in that respect, a system based on what you deserve. // implicit bridge: the paid-in contribution as the measure of desert
+-- {"from": [1, 2, 3], "scheme": "Argument from drifted design: a welfare state that has drifted furthest from the contributory design it was supposed to embody has lost the desert element that design embodied"} --
+(4) [Drift Warrants Restoring the Desert Tier]: A welfare state that has moved further away than any comparable country from the contributory, two-tier design it was supposed to embody should move back toward giving desert — what you have paid in — a greater role, alongside continued provision for need. // implicit normative bridge
+-- {"from": [1, 2, 4], "scheme": "Practical syllogism: the diagnosed drift warrants the corrective move"} --
+(5) [Move Toward Desert-Based System]: The welfare state should be about a bit of both need and desert, and we should move toward a system which is more based on what you deserve. // corpus L209

@@ -1,0 +1,26 @@
+/*
+  Logical reconstruction: <Compulsion to Work>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First reconstruction, no formalization yet (M4).
+  M5 review: former premises (5) [Benefits Already Cut] and (6) [Cuts Not Adequate]
+  removed — they did no inferential work toward the conclusion (spec: no
+  redundant premises). Premises renumbered accordingly.
+*/
+
+<Compulsion to Work> #bartholomew
+{implicit_premises: [2, 4, 5]}
+
+(1) [Recipients Should Work]: If one lot of people is going to give another lot of people money, that second lot of people should be willing to work, and should work. // corpus L83
+(2) [Claimants Given Money By Others]: Claimants on benefits are people who are given money by other people. // implicit: the reciprocality principle as applied to benefit claimants
+-- {"from": [1, 2], "scheme": "Universal instantiation of the reciprocality principle"} --
+(3) Claimants on benefits should be willing to work, and should work.
+(4) [Claimants Will Not Work Unless Compelled]: Able-bodied people of working age on benefits who are not compelled to work will not work, but sit at home on benefits. // implicit: presupposed by "should not be allowed just to sit at home" (corpus L77) and the trap metaphor (corpus L27)
+(5) [Compulsion Ensures Work]: Requiring able-bodied people of working age on benefits to work as a condition of receiving benefits moves claimants off benefits into work. // implicit: corpus L77 "people should be able to be compelled ... to work"
+-- {"from": [3, 4, 5], "scheme": "Practical syllogism: claimants should work; they will work only if compelled, and compulsion achieves this"} --
+(6) [Compel Able-Bodied Claimants]: Able-bodied people of working age on benefits should be compelled to work rather than allowed to sit at home.
+
+[Compulsion Not Incentive]
+  +> [Compulsion Ensures Work]
+
+[Moral Duty to Work]
+  +> [Recipients Should Work]

@@ -1,0 +1,61 @@
+/*
+  Logical reconstruction: <Build Housing Instead>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First reconstruction, informal coarse (R2 batch 3, no formalization).
+
+  Owen Jones's answer to McElvoy's dependency/distortion challenge
+  (corpus L299, drawing on his L291 justification of claiming and on his
+  structural point restated from L279-L283): the claimants are rationally
+  claiming a benefit they need because rents are extortionate and social
+  housing missing, so they cannot be blamed; and the money itself could be
+  put to better use — building housing, which would stimulate the economy,
+  create jobs, bring down the welfare bill and the social-housing waiting
+  list. Building housing is thus the better response on both scores.
+
+  Map edges grounded here:
+  - `[Housing Benefit Dependency] <- <Build Housing Instead>`: declared below
+    from the argument's final conclusion. Contrary, not contradictory (as a
+    general characterization, mirroring the accepted grounding in
+    housing-benefit-structural-argument.argdown): if claiming housing benefit
+    is the rational, unblameworthy response to unaffordable rents and missing
+    social housing, McElvoy's framing of claimants as caught in an incentive-
+    driven dependency "that is not a good way to live and is passed on to
+    children" (corpus L273) fails as a general description of the claiming
+    Jones is defending; McElvoy herself hedges ("I do not mean for all
+    claimants by any means", corpus L293), so both could hold for some
+    claimants.
+  - `[Claiming Housing Benefit Justified] +> <Build Housing Instead>`:
+    grounded by premise-sharing — Jones's justification of claiming
+    (corpus L291) enters below as premise (2) under its map label.
+  - `[Build More Housing] +> <Build Housing Instead>`: grounded by
+    premise-sharing — Fox's build-more-housing demand (corpus L313) enters
+    below as premise (5) under its map label (cross-witness premise).
+  - `[Housing Benefit Goes to Landlords]` also enters as a premise (4): Jones
+    reasserts it himself at corpus L299 ("instead of wasting it lining the
+    pockets of landlords"); on the map the claim supports
+    <Housing Benefit Structural Argument>, whose premise (5) it already is.
+*/
+
+<Build Housing Instead> #jones
+{implicit_premises: [7, 9]}
+
+(1) [Working Claimants Priced Out]: The problem with housing benefit claimants is not lack of employment: they are often in low paid work and, with no social housing and rents soaring, they cannot afford to pay their rent. // corpus L299
+(2) [Claiming Housing Benefit Justified]: In the current context — no social housing, 5 million people on waiting lists, extortionate rents — people who cannot pay their rent should claim housing benefit, and that is not their fault. // corpus L291
+-- {"from": [1, 2], "scheme": "Exculpation: taking the benefit one needs, given circumstances one did not choose, is rational and not blameworthy"} --
+(3) [Claimants Cannot Be Blamed]: The people rationally taking housing benefit because they cannot afford to pay their rent cannot be blamed for claiming it. // corpus L299 ("But you can't blame the people who are rationally taking housing benefit when they can't afford to pay their rent")
+(4) [Housing Benefit Goes to Landlords]: Housing benefit does not go to the tenant; it goes to the landlords who are charging extortionate rents. // corpus L283, L299 ("instead of wasting it lining the pockets of landlords")
+(5) [Build More Housing]: More housing should be built, including over the green belt. // corpus L313 (Fox); cross-witness premise routed on the map as incoming support
+(6) [Housing Benefit Funds Could Build Housing]: The money spent on housing benefit could instead be used to build housing. // corpus L299
+(7) [Building Housing Benefits]: Building housing would stimulate the economy, create jobs, bring down the welfare bill, and bring down the social-housing waiting list. // corpus L299
+-- {"from": [4, 5, 6, 7], "scheme": "Practical syllogism: better use of the same money — the spend that lines landlords' pockets could build the housing that should be built, with further benefits"} --
+(8) [Redirect Housing Benefit to Building]: The money spent on housing benefit should be redirected to building housing. // corpus L299 ("I want to take housing benefit down, and ... it could be used to build housing")
+(9) [Remedy the Circumstances, Not the Claimants]: If the claimants cannot be blamed for claiming, the response should address the circumstances that force the claiming — unaffordable rents and the missing social housing — rather than the claimants; redirecting the money to build housing does so. // implicit normative bridge
+-- {"from": [3, 8, 9], "scheme": "Practical syllogism: from no-blame to a structural remedy"} --
+(10) [Build Housing Is the Better Response]: Building housing is the better response: the money spent on housing benefit should be redirected to building housing, and the people rationally claiming housing benefit cannot be blamed. // corpus L299
+
+// Grounds the map edge [Housing Benefit Dependency] <- <Build Housing
+// Instead> (see header note): as a characterization of the claiming Jones
+// defends, the dependency framing and the rational-claiming verdict are not
+// both true; contrary, not contradictory (see header note).
+[Build Housing Is the Better Response]
+  -> [Housing Benefit Dependency]

@@ -1,0 +1,29 @@
+/*
+  Logical reconstruction: <Triple Crisis Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First reconstruction, no formalization (spec: formalize: selected; not selected).
+  Explanatory argument: the explanandum (high, growing welfare spending) is
+  explained by a triple crisis, not by a loss of self-reliance; the conclusion
+  is worded to contradict the target premise of <Welfare State Causes Mass
+  Unemployment> (corpus L261 vs. corpus L57).
+*/
+
+<Triple Crisis Argument> #jones
+{implicit_premises: [4]}
+
+(1) [Welfare Spending Too High]: Welfare spending in this country is too high. // corpus L251 (Jones's concession — the explanandum)
+(2) [Benefit Bill Not From Scroungers]: The growth of the benefit bill is not to do with a bunch of lazy scroungers. // corpus L251
+(3) [Triple Crisis Explains Benefit Bill]: The benefit bill has grown from a triple crisis: a housing crisis — billions wasted on housing benefit lining the pockets of wealthy landlords because we stopped building social housing; a low-wages crisis — billions spent on tax credits which subsidise low pay; and an unemployment crisis that existed even in the boom period, due to the massive deindustrialisation of Britain and the disappearance of skilled, middle-income jobs. // corpus L251
+(4) [Structural Not Self-Reliance]: Growth of benefit spending caused by a housing crisis, subsidised low pay and vanished skilled jobs is structural growth, not the product of a loss of self-reliance. // implicit bridge: categorises the triple crisis as structural, excluding the self-reliance explanation
+-- {"from": [1, 2, 3, 4], "scheme": "Explanatory reconstruction: the explanandum (high, growing welfare spending) is explained by the triple crisis and not by lost self-reliance"} --
+(5) [Welfarism Growth Structural]: The growth of welfarism has structural causes rather than a loss of self-reliance: the number of people on benefits has soared simply because the jobs that once existed disappeared, not because of the welfare state. // corpus L251, L261
+
+// Attack on <Welfare State Causes Mass Unemployment> (map edge): its premise
+// [Unemployment Entirely Because of Welfare State] says unemployment comes
+// about on a mass permanent scale entirely because of the welfare state;
+// conclusion (5) says benefit claims soar because the jobs that once existed
+// disappeared, not because of the welfare state. Contrary, not contradictory:
+// both can be false (e.g. the welfare state contributes to some unemployment,
+// yet vanished jobs also contribute — neither explanation is the whole story).
+[Welfarism Growth Structural]
+  -> [Unemployment Entirely Because of Welfare State] // against the premise of <Welfare State Causes Mass Unemployment>: if jobs vanished and that is why claims soared, unemployment is not entirely because of the welfare state (corpus L261 vs. corpus L57)

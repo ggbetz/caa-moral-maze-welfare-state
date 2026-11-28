@@ -1,0 +1,1124 @@
+{
+  "schema": 1,
+  "id": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+  "adapter": {
+    "name": "opencode-v2",
+    "runtime": "opencode 2.2.7"
+  },
+  "template": {
+    "version": "0.1.2",
+    "commit": "8d0e866",
+    "dirty": false
+  },
+  "client": "run",
+  "label": null,
+  "started": "2026-11-28T14:43:51Z",
+  "ended": "2026-11-28T15:45:47Z",
+  "human_turns": 1,
+  "sessions": [
+    {
+      "id": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "parent": null,
+      "role": "project-manager",
+      "title": "Corpus argumentation analysis run",
+      "outcome": "succeeded",
+      "started": "2026-11-28T14:43:51Z",
+      "ended": "2026-11-28T15:45:47Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 85,
+          "tokens": {
+            "input": 277458,
+            "output": 33849,
+            "reasoning": 7200,
+            "cache_read": 5073408,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 106,
+      "tool_failures": 6,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd62f592ffe3dJZt6dFIpaeAK",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "annotator",
+      "title": "Create synopsis stub",
+      "outcome": "succeeded",
+      "started": "2026-11-28T14:44:06Z",
+      "ended": "2026-11-28T14:44:13Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 5,
+          "tokens": {
+            "input": 16152,
+            "output": 424,
+            "reasoning": 89,
+            "cache_read": 21824,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 4,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd62f592ffdoHawRePnsOoN1o",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "research-assistant",
+      "title": "Survey corpus for key issues",
+      "outcome": "succeeded",
+      "started": "2026-11-28T14:44:06Z",
+      "ended": "2026-11-28T14:44:32Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 5,
+          "tokens": {
+            "input": 46094,
+            "output": 3448,
+            "reasoning": 16,
+            "cache_read": 28096,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 4,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd6271b1ffe5D43BUcENtpgAi",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "annotator",
+      "title": "Draft coarse synopsis (M1)",
+      "outcome": "succeeded",
+      "started": "2026-11-28T14:44:40Z",
+      "ended": "2026-11-28T14:45:01Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 6,
+          "tokens": {
+            "input": 20687,
+            "output": 3055,
+            "reasoning": 86,
+            "cache_read": 47616,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 8,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd620b3efferJ4JduOJ2ixIya",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "annotator",
+      "title": "Annotate first slice L23–140",
+      "outcome": "succeeded",
+      "started": "2026-11-28T14:45:06Z",
+      "ended": "2026-11-28T14:46:58Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 17,
+          "tokens": {
+            "input": 35230,
+            "output": 6947,
+            "reasoning": 12719,
+            "cache_read": 474688,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 27,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd6043e1ffe4S0Xqe6CkqbIcU",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "mapper",
+      "title": "Build initial map for slice",
+      "outcome": "succeeded",
+      "started": "2026-11-28T14:47:03Z",
+      "ended": "2026-11-28T14:48:54Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 30,
+          "tokens": {
+            "input": 50105,
+            "output": 6553,
+            "reasoning": 14448,
+            "cache_read": 1093888,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 35,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd5e7c9effeizNyBOpxNtFoi8",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "annotator",
+      "title": "Apply map-alignment edits",
+      "outcome": "succeeded",
+      "started": "2026-11-28T14:49:00Z",
+      "ended": "2026-11-28T14:49:18Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 12,
+          "tokens": {
+            "input": 14399,
+            "output": 1769,
+            "reasoning": 226,
+            "cache_read": 140864,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 19,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd5e14abffeLw8g7iRrmw5c0Y",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "reconstructor",
+      "title": "Reconstruct flagship arguments M3",
+      "outcome": "succeeded",
+      "started": "2026-11-28T14:49:26Z",
+      "ended": "2026-11-28T14:51:57Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 34,
+          "tokens": {
+            "input": 52470,
+            "output": 5722,
+            "reasoning": 20334,
+            "cache_read": 1162240,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 44,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd5bb216ffezFLlbTvQgGmfmw",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "mapper",
+      "title": "Fix ungrounded map edges",
+      "outcome": "succeeded",
+      "started": "2026-11-28T14:52:02Z",
+      "ended": "2026-11-28T14:54:39Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 23,
+          "tokens": {
+            "input": 59756,
+            "output": 6509,
+            "reasoning": 23039,
+            "cache_read": 718592,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 26,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd593ae9ffeWV5JfqK1ig9nPg",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "reconstructor",
+      "title": "Fix reconstruction file issues",
+      "outcome": "succeeded",
+      "started": "2026-11-28T14:54:44Z",
+      "ended": "2026-11-28T14:55:00Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 9,
+          "tokens": {
+            "input": 27928,
+            "output": 1943,
+            "reasoning": 205,
+            "cache_read": 79488,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 14,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd593ae9ffdOgdQqEuObF4lFq",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "annotator",
+      "title": "Apply mapper's annotation requests",
+      "outcome": "succeeded",
+      "started": "2026-11-28T14:54:44Z",
+      "ended": "2026-11-28T14:55:31Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 21,
+          "tokens": {
+            "input": 32827,
+            "output": 5014,
+            "reasoning": 4255,
+            "cache_read": 442176,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 30,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd586081ffe2HPnH06baAFUZv",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "mapper",
+      "title": "Close residual alignment items",
+      "outcome": "succeeded",
+      "started": "2026-11-28T14:55:40Z",
+      "ended": "2026-11-28T14:56:22Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 15,
+          "tokens": {
+            "input": 35653,
+            "output": 3081,
+            "reasoning": 2981,
+            "cache_read": 247552,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 19,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd57b1e5ffefnqx4dUYFOmW7w",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "annotator",
+      "title": "Retarget one-pound-more attack",
+      "outcome": "succeeded",
+      "started": "2026-11-28T14:56:25Z",
+      "ended": "2026-11-28T14:56:37Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 9,
+          "tokens": {
+            "input": 7403,
+            "output": 705,
+            "reasoning": 9,
+            "cache_read": 71296,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 8,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd577637ffeK6VCw2rNAnijOU",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "mapper",
+      "title": "Add one map edge, close M3",
+      "outcome": "succeeded",
+      "started": "2026-11-28T14:56:40Z",
+      "ended": "2026-11-28T14:57:17Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 19,
+          "tokens": {
+            "input": 21156,
+            "output": 1961,
+            "reasoning": 3735,
+            "cache_read": 253440,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 19,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd56d475ffe3ufN5HJdK3cVE1",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "reconstructor",
+      "title": "Formalize key arguments M4",
+      "outcome": "succeeded",
+      "started": "2026-11-28T14:57:21Z",
+      "ended": "2026-11-28T14:59:13Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 38,
+          "tokens": {
+            "input": 41563,
+            "output": 4398,
+            "reasoning": 12036,
+            "cache_read": 936320,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 37,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd54f3c2ffer8fJgn5lrx8xY0",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "annotator",
+      "title": "Annotate Sutherland+O'Brien rounds",
+      "outcome": "succeeded",
+      "started": "2026-11-28T14:59:24Z",
+      "ended": "2026-11-28T15:01:31Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 24,
+          "tokens": {
+            "input": 51550,
+            "output": 6795,
+            "reasoning": 15183,
+            "cache_read": 880448,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 29,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd54f3c1ffeve0yPkj0xnUpHp",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "annotator",
+      "title": "Annotate Jones+panel rounds",
+      "outcome": "succeeded",
+      "started": "2026-11-28T14:59:24Z",
+      "ended": "2026-11-28T15:00:40Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 17,
+          "tokens": {
+            "input": 29197,
+            "output": 4687,
+            "reasoning": 8485,
+            "cache_read": 368704,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 20,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd52ded1ffeIl15NkHG63XHbV",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "mapper",
+      "title": "Extend map to whole corpus",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:01:41Z",
+      "ended": "2026-11-28T15:07:37Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 87,
+          "tokens": {
+            "input": 138205,
+            "output": 16401,
+            "reasoning": 32761,
+            "cache_read": 6237440,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 107,
+      "tool_failures": 0,
+      "tool_refusals": 14
+    },
+    {
+      "id": "ses_ddd4d6042ffeKHH8zgIfELrF75",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "annotator",
+      "title": "Apply 8 relabels",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:07:41Z",
+      "ended": "2026-11-28T15:07:58Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 10,
+          "tokens": {
+            "input": 41449,
+            "output": 2729,
+            "reasoning": 138,
+            "cache_read": 150208,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 18,
+      "tool_failures": 2,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd4d1882ffe86ZpuHTXUCc40V",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "mapper",
+      "title": "Add tax-credit edge",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:07:59Z",
+      "ended": "2026-11-28T15:08:18Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 14,
+          "tokens": {
+            "input": 20232,
+            "output": 1328,
+            "reasoning": 707,
+            "cache_read": 143104,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 14,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd4cac62ffefc07LM4RYFNUSf",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "review-lead",
+      "title": "Quality review of CAA",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:08:27Z",
+      "ended": "2026-11-28T15:14:18Z",
+      "models": {
+        "huggingface-router/glm-flash-medium": {
+          "messages": 17,
+          "tokens": {
+            "input": 102715,
+            "output": 4400,
+            "reasoning": 8621,
+            "cache_read": 480128,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 26,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd4ba028ffeA0if2yIPXETd7H",
+      "parent": "ses_ddd4cac62ffefc07LM4RYFNUSf",
+      "role": "research-assistant",
+      "title": "Critic pass on CAA artifacts",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:09:36Z",
+      "ended": "2026-11-28T15:12:32Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 19,
+          "tokens": {
+            "input": 61304,
+            "output": 6815,
+            "reasoning": 8130,
+            "cache_read": 574848,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 22,
+      "tool_failures": 2,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd4724c8ffecLgggGrsEhXHEY",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "mapper",
+      "title": "R1 pole-hub restructuring",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:14:29Z",
+      "ended": "2026-11-28T15:20:38Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 95,
+          "tokens": {
+            "input": 116662,
+            "output": 12652,
+            "reasoning": 39546,
+            "cache_read": 7948032,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 96,
+      "tool_failures": 2,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd416253ffeXr1kkf6aYvbPXi",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "governance-steward",
+      "title": "Record R1 decision in RFC",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:20:47Z",
+      "ended": "2026-11-28T15:21:44Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 10,
+          "tokens": {
+            "input": 28829,
+            "output": 2008,
+            "reasoning": 359,
+            "cache_read": 60480,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 13,
+      "tool_failures": 0,
+      "tool_refusals": 1
+    },
+    {
+      "id": "ses_ddd416251ffeRlaqNYMh7jAMwx",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "reconstructor",
+      "title": "Declare McElvoy attack relation",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:20:47Z",
+      "ended": "2026-11-28T15:21:10Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 7,
+          "tokens": {
+            "input": 24057,
+            "output": 1747,
+            "reasoning": 2141,
+            "cache_read": 72960,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 11,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd412e49ffezY5DkT67o9WJfD",
+      "parent": "ses_ddd416253ffeXr1kkf6aYvbPXi",
+      "role": "research-assistant",
+      "title": "Method question for RFC method basis",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:21:00Z",
+      "ended": "2026-11-28T15:21:29Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 11,
+          "tokens": {
+            "input": 14239,
+            "output": 1090,
+            "reasoning": 250,
+            "cache_read": 114816,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 17,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd406040ffeKlwyPSASzn7T5n",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "review-lead",
+      "title": "Confirm R1 resolution",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:21:53Z",
+      "ended": "2026-11-28T15:22:34Z",
+      "models": {
+        "huggingface-router/glm-flash-medium": {
+          "messages": 12,
+          "tokens": {
+            "input": 31377,
+            "output": 1475,
+            "reasoning": 1382,
+            "cache_read": 197632,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 20,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd3faa42ffelmv8F3fRlBPDAa",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "mapper",
+      "title": "Add missing declared edge",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:22:39Z",
+      "ended": "2026-11-28T15:23:08Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 12,
+          "tokens": {
+            "input": 16838,
+            "output": 1514,
+            "reasoning": 2776,
+            "cache_read": 144128,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 13,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd3e7f20ffeKur4PfarcrFqtx",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "reconstructor",
+      "title": "M7 reconstructions batch 1 (3 arguments)",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:23:56Z",
+      "ended": "2026-11-28T15:28:27Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 37,
+          "tokens": {
+            "input": 77349,
+            "output": 9122,
+            "reasoning": 38023,
+            "cache_read": 2095104,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 48,
+      "tool_failures": 0,
+      "tool_refusals": 1
+    },
+    {
+      "id": "ses_ddd3c264fffew52jF6GXTZ9stM",
+      "parent": "ses_ddd3e7f20ffeKur4PfarcrFqtx",
+      "role": "reconstructor",
+      "title": "Reconstruct Bartholomew + O'Brien arguments",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:26:30Z",
+      "ended": "2026-11-28T15:27:15Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 18,
+          "tokens": {
+            "input": 70462,
+            "output": 3604,
+            "reasoning": 3722,
+            "cache_read": 374528,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 32,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd3c264fffdGsOn4zGs7iLwAN",
+      "parent": "ses_ddd3e7f20ffeKur4PfarcrFqtx",
+      "role": "reconstructor",
+      "title": "Reconstruct Jones triple-crisis argument",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:26:30Z",
+      "ended": "2026-11-28T15:26:54Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 12,
+          "tokens": {
+            "input": 19681,
+            "output": 2235,
+            "reasoning": 727,
+            "cache_read": 200448,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 20,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd3a4b3dffegYUzRB8aBG2A6F",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "mapper",
+      "title": "M7 batch 1 map-side fixes (7 items)",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:28:31Z",
+      "ended": "2026-11-28T15:29:36Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 23,
+          "tokens": {
+            "input": 37120,
+            "output": 3813,
+            "reasoning": 6759,
+            "cache_read": 597504,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 24,
+      "tool_failures": 2,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd392dbdffePA1Wz2vhg1ML8x",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "annotator",
+      "title": "M7 batch 1 annotation-side fixes",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:29:45Z",
+      "ended": "2026-11-28T15:30:35Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 21,
+          "tokens": {
+            "input": 43362,
+            "output": 1926,
+            "reasoning": 4298,
+            "cache_read": 481984,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 26,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd386157ffedVpJ21QsnONvtc",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "mapper",
+      "title": "Add Trap Abolition cross-ref, recheck",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:30:37Z",
+      "ended": "2026-11-28T15:30:57Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 15,
+          "tokens": {
+            "input": 18665,
+            "output": 1892,
+            "reasoning": 133,
+            "cache_read": 141312,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 16,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd37fd4fffe3c5Ml61rVTtDsN",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "reconstructor",
+      "title": "Declare Blame-the-System support relation",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:31:02Z",
+      "ended": "2026-11-28T15:31:21Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 10,
+          "tokens": {
+            "input": 12693,
+            "output": 1526,
+            "reasoning": 1175,
+            "cache_read": 133888,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 14,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd379e6effekuge1rUh4w6Efy",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "mapper",
+      "title": "Reconnect map to single component",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:31:27Z",
+      "ended": "2026-11-28T15:32:54Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 33,
+          "tokens": {
+            "input": 43863,
+            "output": 4455,
+            "reasoning": 10196,
+            "cache_read": 884480,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 43,
+      "tool_failures": 1,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd362c2dffetgDUuzDu14UJWZ",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "annotator",
+      "title": "Drop C-will-broken relation",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:33:02Z",
+      "ended": "2026-11-28T15:33:20Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 11,
+          "tokens": {
+            "input": 17226,
+            "output": 1633,
+            "reasoning": 11,
+            "cache_read": 96512,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 10,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd35c9bcffeN5EAS6XLvZ1e50",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "mapper",
+      "title": "Resolve isolated Will Broken node",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:33:27Z",
+      "ended": "2026-11-28T15:34:14Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 31,
+          "tokens": {
+            "input": 18842,
+            "output": 2641,
+            "reasoning": 2375,
+            "cache_read": 472832,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 35,
+      "tool_failures": 1,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd34e71dffeQffxA5UqGpXXVQ",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "reconstructor",
+      "title": "M7 reconstructions batch 2 (4 arguments)",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:34:25Z",
+      "ended": "2026-11-28T15:37:24Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 39,
+          "tokens": {
+            "input": 54519,
+            "output": 6534,
+            "reasoning": 30312,
+            "cache_read": 2304256,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 47,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd31dac1ffej6p7jWyH2KmGVJ",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "mapper",
+      "title": "M7 batch 2 map-side fixes",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:37:45Z",
+      "ended": "2026-11-28T15:40:14Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 40,
+          "tokens": {
+            "input": 55053,
+            "output": 4533,
+            "reasoning": 22693,
+            "cache_read": 1677312,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 44,
+      "tool_failures": 0,
+      "tool_refusals": 2
+    },
+    {
+      "id": "ses_ddd2f728effe68Sn5SuJkM0rJi",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "annotator",
+      "title": "M7 batch 2 annotation decisions",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:40:22Z",
+      "ended": "2026-11-28T15:40:48Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 9,
+          "tokens": {
+            "input": 14068,
+            "output": 1307,
+            "reasoning": 14,
+            "cache_read": 90688,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 12,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd2efe2bffeVNSjW75Rj0kcBG",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "reconstructor",
+      "title": "Declare HB structural contrary relation",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:40:52Z",
+      "ended": "2026-11-28T15:41:37Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 24,
+          "tokens": {
+            "input": 21438,
+            "output": 2831,
+            "reasoning": 4001,
+            "cache_read": 419584,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 26,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd2e240affeYrVfGQITTafRuv",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "reconstructor",
+      "title": "Resolve two HB dependency attack edges",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:41:48Z",
+      "ended": "2026-11-28T15:42:45Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 22,
+          "tokens": {
+            "input": 28693,
+            "output": 2828,
+            "reasoning": 7431,
+            "cache_read": 486144,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 26,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd2d3753ffe3MQk5sgLo4gEyZ",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "mapper",
+      "title": "HB cluster map-edge fixes",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:42:49Z",
+      "ended": "2026-11-28T15:44:14Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 52,
+          "tokens": {
+            "input": 36055,
+            "output": 6684,
+            "reasoning": 4342,
+            "cache_read": 1142272,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 53,
+      "tool_failures": 3,
+      "tool_refusals": 1
+    },
+    {
+      "id": "ses_ddd2bda29ffey8wugq9ruWCzM6",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "reconstructor",
+      "title": "Declare Household Disincentive support",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:44:18Z",
+      "ended": "2026-11-28T15:45:02Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 14,
+          "tokens": {
+            "input": 19073,
+            "output": 1607,
+            "reasoning": 3984,
+            "cache_read": 248576,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 21,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd2b27c7ffe8MaQ7OLEumxF0h",
+      "parent": "ses_ddd6331cdffeDEBbmZ5a7K341e",
+      "role": "annotator",
+      "title": "Retarget C-hb-landlords relation",
+      "outcome": "succeeded",
+      "started": "2026-11-28T15:45:04Z",
+      "ended": "2026-11-28T15:45:20Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 9,
+          "tokens": {
+            "input": 13375,
+            "output": 631,
+            "reasoning": 9,
+            "cache_read": 84352,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 10,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    }
+  ]
+}

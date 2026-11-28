@@ -1,0 +1,72 @@
+/*
+  Logical reconstruction: <Innate Industry Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Fine-scale reconstruction with small propositional SMT formalization
+  (milestone M4). Formalization split the originally compressed sufficiency
+  inference into two sub-inferences with one intermediate conclusion.
+*/
+
+<Innate Industry Objection> #longley
+{implicit_premises: [3, 5]}
+
+(1) [Desire to Work Is Innate]: The desire to work is innate: people want work's creativity, industry and the social context and relationships that go with it. // corpus L113
+{
+  formula: "innate"
+  declarations:
+    "(declare-const innate Bool)": "the desire to work is innate"
+}
+(2) [If Nature Then Work]: If it is people's nature to work and the work is there, then they go and do it. // corpus L101
+{
+  formula: "(=> (and nature work_there) work_own_accord)"
+  declarations:
+    "(declare-const nature Bool)": "it is able-bodied claimants' nature to work"
+    "(declare-const work_there Bool)": "the work is there (enough suitable work is available)"
+    "(declare-const work_own_accord Bool)": "able-bodied claimants go and work of their own accord"
+}
+(3) [Innate Desire Is Nature]: An innate desire to work makes it people's nature to work. // implicit bridge between premises (1) and (2)
+{
+  formula: "(=> innate nature)"
+}
+-- {"from": [1, 2, 3], "scheme": "Motivational sufficiency (hypothetical syllogism): an innate desire to work suffices for working when work is available"} --
+(4) [Claimants Would Work of Their Own Accord]: Able-bodied claimants would go and work of their own accord if the work were available.
+{
+  formula: "(=> work_there work_own_accord)"
+}
+(5) [Own Accord Uncompelled]: If able-bodied claimants would go and work of their own accord when the work is available, they need not be compelled to work. // implicit normative bridge
+{
+  formula: "(=> (=> work_there work_own_accord) no_compel)"
+  declarations:
+    "(declare-const no_compel Bool)": "able-bodied claimants need not be compelled to work"
+}
+-- {"from": [4, 5], "scheme": "modus ponens"} --
+(6) [No Need to Compel Claimants]: Able-bodied claimants need not be compelled to work.
+{
+  formula: "no_compel"
+}
+
+[Claimants Will Not Work Unless Compelled]
+  -> [No Need to Compel Claimants] // against premise (4) of <Compulsion to Work>: claimants who would work of their own accord (given available work) will not "sit at home on benefits" unless compelled
+
+// R1: McElvoy (corpus L323) — "there is an internal failure in some cases" contradicts Clifford's blanket
+// innateness premise: "I disagree with Clifford on this as well". Contrary, not contradictory:
+// both can be false (the desire is not innate, yet no internal failure either — external causes).
+[Internal Failure Exists]
+  -> [Desire to Work Is Innate] // against premise (1): some cases of internal failure exclude a universal innate desire to work
+
+// M8 coverage: Longley's opening reply (corpus L11) — behind Cameron's charge
+// "there is what seems to be a fundamental anthropological mistake — he
+// assumes that people are incentivised to remain unemployed"; people are
+// naturally industrious. The innateness thesis undercuts the incentive
+// assumption of the chair-relayed charge (precedent:
+// [Cameron Under-25 Housing Benefit Plan]). Contrary, not contradictory: an
+// innate desire to work is compatible with incentives reinforcing or
+// distorting it — the thesis conflicts with the charge's presupposition that
+// people must be bribed into work, not with every version of the charge.
+[Desire to Work Is Innate]
+  -> [Perverse Incentives Charge]
+
+// M8 coverage: Fox (corpus L21) endorses the charge's dependency component:
+// "we actually encourage people to become dependent on the state". Partial,
+// defeasible support for the compound charge.
+[Welfarism Encourages Dependency]
+  +> [Perverse Incentives Charge]

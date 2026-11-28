@@ -1,0 +1,35 @@
+/*
+  Logical reconstruction: <Jobs Before Compulsion>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First reconstruction, no formalization (M5: not a selected key argument).
+  [Jobs First Objection] and [Will Broken by Unemployment] enter as verbatim
+  titled premises, grounding the map edges
+  `<Jobs Before Compulsion> <+ [Jobs First Objection]` (same statement) and
+  `[Will Broken by Unemployment] +> <Jobs Before Compulsion>` (same statement as
+  premise (2)). The attack on <Compulsion to Work> is declared as the final
+  conclusion's contrary against [Compulsion Ensures Work]: Bartholomew asserts
+  (corpus L77, L111) that requiring claimants to work moves them into work in
+  the actual situation of scarce jobs — 2.5 million unemployed against fewer
+  than 500,000 vacancies, which both speakers accept — and Longley's priority
+  objection (corpus L97) denies that compulsion can move claimants where the
+  jobs the duty provides are missing. With enough jobs available the two could
+  both hold, so the relation is `->` (contrary), not `><`.
+*/
+
+<Jobs Before Compulsion> #longley
+{implicit_premises: [4, 5]}
+
+(1) [Jobs First Objection]: The fundamental duty society has towards the unemployed is to make sure there are enough jobs for them to take the opportunity to go and work. // corpus L97
+(2) [Will Broken by Unemployment]: Unemployment breaks unemployed people's will to work, as their depression shows. // corpus L87, L89
+-- {"from": [2], "scheme": "Remediation: what unemployment itself has broken is to be restored by the opportunities the duty provides, not by compulsion"} --
+(3) [Broken Will Calls for Jobs, Not Compulsion]: Since it is unemployment itself that breaks unemployed people's will to work, their situation calls for the jobs that would restore it, not for the compulsion of the very people whose will it broke. // implicit bridge; Longley pressing Bartholomew's own concession of depression among the unemployed (corpus L87: "their will has been broken by unemployment, has it not?", L89)
+(4) [Compulsion Requires Jobs]: A requirement that able-bodied claimants go and work can be met only if there are enough jobs for them to take. // implicit; presupposed by "enough jobs for them to take the opportunity to go and work" (corpus L97)
+(5) [No Compulsion Ahead of the Duty]: Society should not impose on claimants a requirement that its own unmet fundamental duty towards them leaves them unable to meet. // implicit normative bridge
+-- {"from": [1, 3, 4, 5], "scheme": "Practical syllogism: the fundamental duty is jobs first (1); the will unemployment broke is restored by jobs, not compulsion (3); compulsion presupposes the jobs the duty provides (4, 5)"} --
+(6) [No Compulsion Without Jobs]: While not enough jobs are available, requiring able-bodied claimants to work as a condition of receiving benefits cannot move them into work — there are no jobs to move them into — so they should not be compelled to work while not enough jobs are available. // corpus L97
+
+// Grounds the map edge <Compulsion to Work> <- <Jobs Before Compulsion>
+// against premise (7) [Compulsion Ensures Work], in the situation of scarce
+// jobs that both speakers accept (see header note).
+[No Compulsion Without Jobs]
+  -> [Compulsion Ensures Work]

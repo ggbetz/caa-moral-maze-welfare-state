@@ -1,0 +1,54 @@
+/*
+  Logical reconstruction: <Abolition Feasibility Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Fine-scale reconstruction with SMT formalization (key argument; milestone M4).
+  The feasibility reasoning is essentially quantitative, so the formalization
+  is arithmetical: counts of unemployed people, vacancies and survivors.
+  M5 review: former premise (2) packed two claims into one implication; split
+  into (2) survival only via a job found and (3) job-finders bounded by
+  vacancies, with (4) as the intermediate counting conclusion.
+*/
+
+<Abolition Feasibility Objection> #malik
+{implicit_premises: [6]}
+
+(1) There are currently 2.5 million unemployed people and fewer than 500,000 vacancies. // corpus L47
+{
+  formula: "(and (= unemployed 2500000) (< vacancies 500000))"
+  declarations:
+    "(declare-const unemployed Int)": "number of unemployed people (currently 2.5 million)"
+    "(declare-const vacancies Int)": "number of job vacancies (currently fewer than 500,000)"
+}
+(2) If the welfare state were abolished together with welfare provisions, unemployed people would have to live on the wages of a job they actually found. // corpus L47, Malik's question premise
+{
+  formula: "(=> abolish (<= survivors job-findable))"
+  declarations:
+    "(declare-const survivors Int)": "number of unemployed people who would survive if the welfare state were abolished (each on the wages of a job actually found)"
+    "(declare-const job-findable Int)": "number of unemployed people who could find such a job"
+    "(declare-const abolish Bool)": "the welfare state should be abolished altogether"
+}
+(3) No more of them could find such a job than there are vacancies. // corpus L47: the counting clause made explicit
+{
+  formula: "(<= job-findable vacancies)"
+}
+-- {"from": [2, 3], "scheme": "Chain of bounds: only job-finders survive, and job-finders are bounded by vacancies"} --
+(4) If the welfare state were abolished, at most vacancies-many unemployed people would survive on the wages of a job actually found.
+{
+  formula: "(=> abolish (<= survivors vacancies))"
+}
+-- {"from": [1, 4], "scheme": "Feasibility counting: with 2.5 million unemployed and fewer than 500,000 vacancies, at least two million would be left without means"} --
+(5) If the welfare state were abolished, around two million unemployed people would have no means of survival, since there is no work for them.
+{
+  formula: "(=> abolish (>= (- unemployed survivors) 2000000))"
+}
+(6) A policy that would leave around two million unemployed people with no means of survival should not be adopted. // implicit normative bridge; Malik's rhetorical question "how would those 2 million people survive?"
+{
+  formula: "(=> (>= (- unemployed survivors) 2000000) (not abolish))"
+}
+-- {"from": [5, 6], "scheme": "Normative bridge from adverse consequences (hypothetical syllogism)"} --
+(7) The welfare state should not be abolished altogether.
+{
+  formula: "(not abolish)"
+}
+  -> [Abolish Welfare State]
+     {formula: "abolish"}

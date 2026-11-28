@@ -1,0 +1,55 @@
+/*
+  Logical reconstruction: <Incentives Over Labels>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First reconstruction, no formalization (M5: not a selected key argument).
+  This reconstructs O'Brien's reply (corpus L215) to Longley's fourth-child
+  question (corpus L213). Map edges grounded here:
+  - `[Fourth Child Objection] <- <Incentives Over Labels>`: declared below as
+    [Focus on Incentives Not Labels] -> [Fourth Child Objection]. The objection's
+    question ("If we return to the notion of the deserving and the undeserving
+    poor, what happens to the children?") presupposes that the notion is one
+    worth returning to; O'Brien's verdict that the terms are not particularly
+    helpful denies exactly that, so the fourth-child worry loses its purchase
+    rather than being answered on its own terms. Underminer against the
+    presupposition; contrary, not contradictory (the terms could be unhelpful
+    and the children's position still puzzling).
+  - `<Incentives Over Labels> <- [Substantial Blame Claim]`: declared below as
+    [Substantial Blame Claim] -> [Desert Terms Unhelpful]. Longley (corpus
+    L217) grants the point only conditionally — "even if you don't accept the
+    term", there is substantial blame — attacking O'Brien's dismissal of the
+    labels: if a substantial element of blame on the so-called undeserving is
+    real, the terms track something the policy debate cannot simply drop.
+  No edge to [Move Toward Desert-Based System] is declared: O'Brien's
+  conclusion here is about incentives vs. labels, not about a contributory
+  desert-based system (that is the separate L209 exchange).
+*/
+
+<Incentives Over Labels> #obrien
+{implicit_premises: [3]}
+
+(1) [Desert Terms Unhelpful]: The terms 'deserving' and 'undeserving' are not particularly helpful. // corpus L215
+(2) [Cash Benefits Solve Only Today]: The policy pursued for quite a long time of fighting poverty mainly by giving people more in cash benefits solves the problem today, but not over the long run. // corpus L215
+(3) [Unhelpful Terms Should Not Frame Policy]: Policy should not be framed around terms that are not helpful for thinking about the problem. // implicit normative bridge: presupposed by O'Brien's move from "not particularly helpful" to "what we do need to think about" (corpus L215)
+-- {"from": [1, 3], "scheme": "Practical syllogism: the labels are unhelpful, so policy should not be framed by them"} --
+(4) [Drop the Labels]: Policy should not be framed in terms of the deserving and the undeserving (labelling claimants). // corpus L215, "I don't think these terms 'deserving' or 'undeserving' are particularly helpful"
+-- {"from": [2, 4], "scheme": "Reorientation: replace the failing framing with what does address the problem"} --
+(5) [Focus on Incentives Not Labels]: Policy should focus on people's incentives — how they are set up so that people do the right things — and on moving more people into work and reducing unemployment, rather than on labelling claimants. // corpus L215
+
+// Grounds the map edge [Fourth Child Objection] <- <Incentives Over Labels>
+// (see header note). Declared from the conclusion, as the map edge runs from
+// the argument: the objection's question ("If we return to the notion of the
+// deserving and the undeserving poor, what happens to the children of the
+// undeserving?", corpus L213) draws its force from the presupposition that
+// policy should return to that notion. O'Brien's conclusion — policy should
+// focus on incentives, not on labelling claimants — rejects that
+// presupposition, so the fourth-child worry never gets a grip: it is a
+// contrary, not the contradictory (the conditional itself could still be
+// true; the attack targets its policy upshot).
+[Focus on Incentives Not Labels]
+  -> [Fourth Child Objection]
+
+// Grounds the map edge <Incentives Over Labels> <- [Substantial Blame Claim]
+// (see header note): the substantial-blame remark attacks the dismissal of
+// the labels, not the positive incentive conclusion.
+[Substantial Blame Claim]
+  -> [Desert Terms Unhelpful]

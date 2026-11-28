@@ -1,0 +1,55 @@
+/*
+  Logical reconstruction: <Working Tax Credit Counterexample>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First reconstruction, no formalization (M5: not a selected key argument).
+  This reconstructs Malik's reply (corpus L243) to O'Brien's fairness-of-any-job
+  defence (corpus L241): people already take even badly paid jobs, so benefits
+  do not disincentivise work. Map edges grounded here:
+  - `[Benefits Disincentivise Work] <- <Working Tax Credit Counterexample>`:
+    declared below as [Benefits Do Not Disincentivise Work] -> [Benefits
+    Disincentivise Work]. The map comment (map.argdown L513) records the
+    claim as an implicit premise of O'Brien's incentive case, made explicit
+    as Malik's target (corpus L243); no annotation item.
+  - `<Five Million Workless> <- <Working Tax Credit Counterexample>`:
+    declared below as [Benefits Do Not Disincentivise Work] -> [Widespread
+    Worklessness Calls for Activation], against premise (4) of <Five Million
+    Workless>. Reconstruction judgment (flagged): the relation is contrary,
+    not contradictory. Premise (4) prescribes activation "aimed at moving
+    those people into work"; Malik's counterexample denies that incentive
+    considerations explain worklessness — people are desperate to work even
+    when benefits top up badly paid jobs — so activation designed to counter
+    benefit disincentives does not answer the workless situation. O'Brien
+    could grant that in-work benefits do not disincentivise while keeping a
+    qualified activation agenda (his reply, corpus L245, pivots to the tax
+    credit structure), so the claims are rivals about what answers the
+    situation, not strict contradictories.
+  The rediagnosis (what, if not disincentives, explains worklessness) is kept
+  inside the final conclusion rather than as a separate step: the alignment
+  check grounds both map edges from the final conclusion alone, and the map
+  attributes both edges to this one argument.
+*/
+
+<Working Tax Credit Counterexample> #malik
+
+(1) [Nearly Two Million on Working Tax Credit]: Nearly two million people are on working tax credit — in jobs so badly paid that they cannot survive without benefits, jobs that have to be topped up by benefits. // corpus L243
+(2) [People Are Desperate to Work]: A high proportion of people are desperate to work, working for such low wages that they need benefits to top them up. // corpus L243
+-- {"from": [1, 2], "scheme": "Counterexample: people in work on benefit-topped-up wages show that benefits do not keep people out of work"} --
+(3) [In-Work Benefits Do Not Deter Work]: Benefits do not stop people taking jobs: people take even jobs so badly paid that they need benefits to survive in them. // implicit summarising bridge from (1) and (2): Malik's "But people do take those jobs" (corpus L243) draws the counterexample's moral
+-- {"from": [3], "scheme": "Denial of the disincentive thesis: if benefits disincentivised work, takers of benefit-topped-up jobs would be hard to find, and they are not"} --
+(4) [Benefits Do Not Disincentivise Work]: Benefits do not take people out of jobs or disincentivise people from working — the argument that benefits disincentivise work simply does not work — so widespread worklessness is not explained by benefits disincentivising work, and making the benefit system activating to counter the disincentive effect of benefits does not answer the workless situation. // corpus L243
+
+// Grounds the map edge [Benefits Disincentivise Work] <-
+// <Working Tax Credit Counterexample> (see header note): Malik's direct
+// denial of the disincentive thesis. Contrary, not contradictory: his
+// counterexample concerns in-work benefits topping up low wages; the
+// disincentive claim spans out-of-work benefits as well, so he shows the
+// thesis does not work as a general account rather than falsifying every
+// version of it.
+[Benefits Do Not Disincentivise Work]
+  -> [Benefits Disincentivise Work]
+
+// Grounds the map edge <Five Million Workless> <-
+// <Working Tax Credit Counterexample> against premise (4) [Widespread
+// Worklessness Calls for Activation] (see header note).
+[Benefits Do Not Disincentivise Work]
+  -> [Widespread Worklessness Calls for Activation]

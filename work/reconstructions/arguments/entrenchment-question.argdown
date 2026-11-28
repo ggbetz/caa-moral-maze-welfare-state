@@ -1,0 +1,112 @@
+/*
+  Logical reconstruction: <Entrenchment Question>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First reconstruction, no formalization (spec: formalize: selected — informal
+  coarse reconstruction preferred; the inference is a risk assessment, not
+  subtle).
+
+  Sutherland's worry about the punitive turn (corpus L159): given the
+  demoralisation of people born into a culture of poverty, it is doubtful
+  whether a punitive, carrot-and-stick welfare state is sufficient to break
+  that perceived cycle — so such a welfare state may further entrench the
+  poverty instead of solving it. The worry is developed in the same exchange
+  through welfare-to-work: what the carrot-and-stick approach moves people
+  into may be low-paid, harmful work (corpus L161-L167).
+
+  Map edges grounded here:
+  - `[Welfarism Demoralises] +> <Entrenchment Question>`: Fox's demoralisation
+    claim (corpus L309) is Sutherland's starting point (corpus L159, "this
+    idea of this demoralisation"); it enters as premise (1), so the
+    claim-to-argument support is grounded by its use as a premise.
+  - `[Low-Pay Harm] +> <Entrenchment Question>`: Sutherland's low-pay harm
+    claim (corpus L167) enters as premise (5), his ground that the
+    carrot-and-stick approach can make things worse; it feeds the intermediate
+    conclusion (6), which carries the harm route into the final inference.
+  - `<Compulsion to Work> <- <Entrenchment Question>`: declared below as the
+    conclusion's contrary against premise (5) of <Compulsion to Work>,
+    [Compulsion Ensures Work]. Defeasible rather than outright contradictory:
+    the conclusion says the punitive approach MAY further entrench poverty,
+    while [Compulsion Ensures Work] assures that compulsion moves claimants
+    off benefits into work. Argdown `->` carries the attack; the modality is
+    noted in the comment.
+*/
+
+<Entrenchment Question> #sutherland
+{implicit_premises: [4]}
+
+(1) [Welfarism Demoralises]: The sense of individual self-reliance — standing on your own two feet, doing everything to avoid taking money from the state — has been sapped away, chipped away at, by the growth of welfarism. // corpus L159 (Sutherland picks up "this idea of this demoralisation"; claim stated by Fox, corpus L309)
+(2) [Born Into Culture of Poverty]: This demoralisation can happen to people who have been born into a culture of poverty. // corpus L159
+(3) [Doubtful Sufficiency]: It is doubtful whether a punitive welfare state — one which attempts to socially engineer, prodding and poking people carrot-and-stick into work — is sufficient to break this apparent, perceived cycle of poverty. // corpus L159
+(4) [Carrot-and-Stick Moves Into Work]: A carrot-and-stick welfare state moves people off benefits into work, where the work may be low paid, in very poor conditions, or damaging to health. // implicit bridge from the welfare-to-work exchange (corpus L161-L167)
+(5) [Low-Pay Harm]: Work that is low paid, in very poor conditions, or causes damage to health is a bad thing for those who take it. // corpus L167
+-- {"from": [4, 5], "scheme": "Application of the harm claim to those the carrot-and-stick approach moves into work"} --
+(6) [Carrot-and-Stick Can Make Things Worse]: A punitive carrot-and-stick welfare state that moves people off benefits into work can make things worse for those it moves, when the work available to them is low paid, in very poor conditions, or damaging to health. // implicit intermediate conclusion
+-- {"from": [1, 2, 3, 6], "scheme": "Risk argument: the proposed remedy addresses a demoralisation it may not break and may make things worse for those it moves into work"} --
+(7) [May Further Entrench Poverty]: Such a punitive carrot-and-stick welfare state may further entrench the type of poverty instead of solving it. // corpus L159
+
+// Grounds the map edge <Compulsion to Work> <- <Entrenchment Question>
+// (against premise (5) of <Compulsion to Work>): if the punitive
+// carrot-and-stick approach may entrench the poverty instead of solving it,
+// it is not settled that compulsion moves claimants off benefits into work —
+// the assurance [Compulsion Ensures Work] requires. Defeasible "may" attack:
+// contrary to the assurance, not its outright contradictory (the approach
+// could both move some claimants into work and entrench poverty for others).
+[May Further Entrench Poverty]
+  -> [Compulsion Ensures Work]
+
+// Further map edges running through claims that occur in this file
+// (validator-requested declarations; statements as defined in map.argdown):
+
+// [Exploitation Floor] +> [Low-Pay Harm]: Sutherland (corpus L167, L171) —
+// there is a bottom line for any work beyond which it turns into outright
+// exploitation, so work below that minimum (low paid, very poor conditions,
+// damaging to health) is a bad thing for those who take it.
+[Exploitation Floor]
+  +> [Low-Pay Harm]
+
+// [Low-Pay Harm] -> [Dependency on Work]: Sutherland concedes that
+// welfare-to-work creates a dependency on work (corpus L163), but when asked
+// whether that is a bad thing answers "If it's low paid ... then certainly I
+// think it is" (corpus L167) — the low-pay harm claim is his attack on the
+// unqualified endorsement of dependency on work. Contrary, not contradictory:
+// a dependency on work can coexist with that work being low-paid and harmful;
+// the attack targets the unqualified positive verdict.
+[Low-Pay Harm]
+  -> [Dependency on Work]
+
+// [Sense of Entitlement] +> [Welfarism Demoralises]: Fox asserts the
+// entitlement herself in cross-examination (corpus L267) — that the young
+// expect support rather than self-reliance supports the sapping thesis.
+[Sense of Entitlement]
+  +> [Welfarism Demoralises]
+
+// [Welfarism Impact Discussion] +> [Welfarism Demoralises]: Fox's impact
+// claim (corpus L309) supports the sapping thesis.
+[Welfarism Impact Discussion]
+  +> [Welfarism Demoralises]
+
+// [Welfarism Demoralises] +> [Third Way Encouragement]: Fox (corpus L177),
+// "One of my concerns is this demoralisation question" — the sapping concern
+// is why she urges a third way for the young.
+[Welfarism Demoralises]
+  +> [Third Way Encouragement]
+
+// [No Social Circumstances] -> [Third Way Encouragement]: Sutherland
+// (corpus L175ff) — we do not have the social circumstances to provide that
+// third way for our young people. Contrary, not contradictory: the third way
+// can still be urged as an ideal while the social circumstances to provide
+// it are lacking (the attack is on its feasibility here and now).
+[No Social Circumstances]
+  -> [Third Way Encouragement]
+
+// [Welfarism Beyond Safety Net] +> [Welfarism Impact Discussion]: Fox's
+// opening assessment (corpus L21) is the ground for her later impact claim
+// (corpus L309).
+[Welfarism Beyond Safety Net]
+  +> [Welfarism Impact Discussion]
+
+// [Common Moral Seriousness] +> [Welfarism Impact Discussion]: Longley's
+// common ground (corpus L305) that all sides recognise the serious moral
+// issue underwrites Fox's impact claim (corpus L309).
+[Common Moral Seriousness]
+  +> [Welfarism Impact Discussion]

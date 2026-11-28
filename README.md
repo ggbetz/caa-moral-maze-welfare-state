@@ -36,18 +36,46 @@ A comprehensive argumentation analysis of a **multi-speaker radio debate on the 
 
 The requirement is operationalized in scope (every mapped node carries a tag; the chair's moderation remarks need no nodes and are covered by sections) and exactness (one canonical tag per speaker, applied wherever attribution holds, also in reconstructions). The speaker-tag scheme is to be documented in an early RFC. Rationality standard (deductive validity in classical logic), documentation, scale and accuracy are the profile defaults. Formalization coverage is `selected`; breaking spec changes need no approval during the run.
 
-**Results.** *[TO BE FILLED after the run: completion status (`just all-validate` errors/warnings, milestones in [`work/plan.md`](work/plan.md), review-lead verdict); the key questions identified (RFC link); map size (arguments, claims, support and attack relations); how the speakers line up on the key questions; number of reconstructed and formalized arguments; run statistics (sessions, duration, models); logs in [`runs/`](runs/).]*
+**Results.** Complete run: `just all-validate` passes (0 errors, 0 warnings), all milestones in [`work/plan.md`](work/plan.md) are closed, and the review-lead's closing re-review confirmed the spec as met. The [synopsis](work/synopsis.md) organizes the debate around one central question (what is the welfare state for, and do its negative consequences call for abolition, reform, or retaining and rebuilding it?) and several key issues:
+- perverse incentives against people's natural industry
+- conditionality and workfare
+- whether jobs must exist before claimants can be compelled to work
+- low pay and in-work poverty
+- housing benefit
+- demoralisation
+- solidarity against demonisation
+
+Three thematic groups structure the map: a *dependency* side, a *structural* side, and a *desert-and-children* middle position. Per [RFC 0001](work/rfcs/0001-no-anonymous-claim-nodes-poles-as-group-headings.md) they are group headings, not claims, because no speaker asserts them as such.
+
+The [argument map](work/reconstructions/map.argdown) has 39 arguments and 63 claims of its own, all of them speaker-tagged. With the reconstructions folded in, it has 147 claims, 146 support and 43 attack relations.
+
+How the speakers line up:
+- The dependency side is carried by Bartholomew (9 arguments, 10 claims), O'Brien (8 arguments) and Fox.
+- The structural reply comes from Jones, Malik and Longley. Longley mostly objects through claims (16) rather than arguments (3).
+- Sutherland sits between the sides, open to desert-based welfare but structural on housing.
+- McElvoy puts forward claims only (9), and Buerk only relays Cameron's positions (the perverse-incentives charge and the under-25 housing-benefit plan).
+
+[RFC 0002](work/rfcs/0002-main-auxiliary-inventory-for-r2-restructuring.md) records which of the 39 arguments are main. [27 arguments are reconstructed](work/reconstructions/arguments/): all main arguments, with 12 auxiliary ones left unreconstructed. Two of them, Malik's abolition-feasibility objection and Longley's innate-industry objection, are formalized and checked with Z3.
+
+The annotation divides the transcript into 31 sections and marks 100 spans (39 arguments, 61 claims) with 59 relations; the spans cover 66% of the text.
+
+After onboarding, the run took two unattended project-manager sessions (101 agent sessions, about 115 minutes) with GLM-5.3-Flash (low reasoning effort, medium for the review-lead). The logs are in [`runs/`](runs/).
 
 Known weaknesses, measured against the spec:
 
-- *[TO BE FILLED: weakness 1]*
-- *[TO BE FILLED: weakness 2]*
+- **The map is less connected than documented.** The spec's goals call for "a single, connected argument map". [RFC 0003](work/rfcs/0003-connectivity-interpretation-documented-isolated-clusters.md) reads this as one connected dialectical core plus a few small clusters, each with a documented reason for its isolation. It documents only two 3-node clusters (Longley's solidarity objection; jobs and unemployment curves) and two isolated claims. In fact the main component holds 153 of 186 nodes. Two whole subdebates also sit apart:
+  - Jones's housing-benefit argument, together with McElvoy's dependency charge against housing benefit (18 nodes)
+  - Sutherland's board-and-lodgings precedent against Cameron's under-25 plan (7 nodes)
+- **Formalization is thin.** With `formalize: selected`, the spec asks for fine-scale analysis with "consistent formalizations" for select key arguments. Only 2 of the 27 reconstructions carry formulas, and neither is from the dependency side. Bartholomew's and O'Brien's central arguments (welfare state causes mass unemployment, compulsion to work, conditionality) are reconstructed informally, so the Z3 checks cover little of the debate.
+- **Onboarding follow-ups were dropped.** The project-manager logged at M0 that there was no charter (wrongly) and so never added the charter's follow-ups to the plan:
+  - an RFC documenting the speaker-tag scheme
+  - a stage-two scope/scale checkpoint after the synopsis
 
-<!-- TO BE FILLED: rendered argument map
+  The tags themselves are applied consistently, since the spec states the requirement directly. Premises and conclusions that appear only in reconstructions carry no speaker tag.
+
 [![Argument map of the Moral Maze debate on the welfare state, coloured by speaker](docs/assets/argument-map.png)](docs/assets/argument-map.svg)
 
-*Argument map rendered from [`work/reconstructions/main.argdown`](work/reconstructions/main.argdown), the map with the reconstructions folded in. Node colours mark the speaker who put a claim or argument forward; green arrows are supports, red arrows attacks. Click for the zoomable SVG.*
--->
+*Argument map rendered from [`work/reconstructions/map.argdown`](work/reconstructions/map.argdown), without the reconstructions. Coloured nodes are arguments and white nodes claims. Fill or border colour marks the speaker: Bartholomew vermilion, O'Brien brown, Sutherland dark blue, Jones purple, Longley green, Malik pink, Fox amber, McElvoy light blue, Buerk black. Green arrows are supports, red arrows attacks. Grey boxes are the mapper's groups (Sutherland, O'Brien, Jones, panel review); Bartholomew's round has no heading and stays ungrouped. Click for the zoomable SVG.*
 
 **Licence note.** The corpus transcript is part of the BBC Radio 4 Moral Maze Transcripts by Simon Wells (University of Aberdeen), licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); it is not covered by this repository's AGPL-3.0 licence. Showcase bundles attached to this repository's GitHub releases (the analysis in `work/` and the run logs in `runs/`) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), except for the corpus text they reproduce, which remains under its original licence.
 

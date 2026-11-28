@@ -1,0 +1,53 @@
+/*
+  Logical reconstruction: <Fourth Child Knock-Down>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  First reconstruction, no formalization (M5: not a selected key argument).
+  This reconstructs the UNDERLYING argument of Longley's panel-round knock-down
+  (corpus L347, restating his fourth-child question of corpus L213). The map
+  carries the attack as two claim nodes, [Fourth Child Objection] and
+  [Too Many Deserving Categories]; both enter here as verbatim titled statements
+  (premise and conclusion), so the claim-to-claim edges of the map are grounded
+  by the declarations below. The edge [Circumstances of Having Children] ->
+  [Too Many Deserving Categories] is applied in the R2 recast of the map
+  ([Too Many Deserving Categories] declared at map L671-676): McElvoy accepts
+  the knock-down as "a very good point" (corpus L353) and her circumstances
+  remark does not contradict "we cannot start dividing" as worded.
+*/
+
+<Fourth Child Knock-Down> #longley
+{implicit_premises: [2, 4]}
+
+(1) [Fourth Child Objection]: If we return to the notion of the deserving and the undeserving poor, it is not clear what happens to the children of the undeserving — the fourth child in Cameron's Chinese-style three-child policy. // corpus L213
+(2) [Children of the Undeserving Count as Undeserving]: A division of the population between the deserving and the undeserving applies to households, so the children of the undeserving fall into the undeserving category, though they have done nothing to deserve it. // implicit; corpus L213 "what happens to the children of the undeserving? Are they undeserving?"
+-- {"from": [1, 2], "scheme": "Application of the household distinction to children"} --
+(3) [Undeserving Includes the Innocent]: So the category of the undeserving would include innocent people — the fourth child and others like them — in numbers too large for the division to carry. // corpus L347 "there are too many people included in those categories"
+(4) [Innocent Inclusions Block the Division]: A division of the population between deserving and undeserving cannot be started while its categories sweep in people who bear no blame for their position. // implicit normative bridge: the innocent cannot deserve the exclusion the division imposes
+-- {"from": [3, 4], "scheme": "Practical syllogism: the division would wrongly classify the innocent in large numbers, so it cannot be drawn"} --
+(5) [Too Many Deserving Categories]: We cannot start dividing the population between the deserving and the undeserving because there are too many people included in those categories. // corpus L347
+
+// The chains below route the fourth-child objection through the knock-down to
+// its target; the bridging premises (2) and (4) in this file supply the steps.
+[Fourth Child Objection]
+  +> [Undeserving Includes the Innocent]
+
+[Undeserving Includes the Innocent]
+  +> [Too Many Deserving Categories]
+
+// Grounds the map edge [Too Many Deserving Categories] -> [Move Toward Desert-Based
+// System]: contrary, not contradictory — a desert-based system requires
+// drawing the very division the knock-down declares impossible to start, so
+// not both can be adopted; both can fail (a pure need-based system).
+[Too Many Deserving Categories]
+  -> [Move Toward Desert-Based System]
+
+// Grounds the map edge [Pound In Pound Out Balance] +> [Move Toward
+// Desert-Based System] (requested via the project-manager after the mapper
+// removed a miswired edge to [Safety Net in Full Employment]): McElvoy
+// attributes to Cameron a two-part rationale — "we do need to get back to
+// this idea of desert, and also that ... you should pay in and take out ...
+// in some sort of a balance" (corpus L157). Contribution-proportionality is
+// the paradigm of desert-based benefits (cf. corpus L209, L151); the balance
+// claim thus supports the move toward the desert-based system, though it
+// does not entail it ("a bit of both" allows need-based elements too).
+[Pound In Pound Out Balance]
+  +> [Move Toward Desert-Based System]
