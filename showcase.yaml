@@ -1,0 +1,18 @@
+# Showcase metadata (RFC 0015 §3).
+title: Moral Maze — Rethinking the Welfare State
+summary: >-
+  Annotation, speaker-tagged argument map and logical reconstruction of the
+  BBC Radio 4 Moral Maze debate "Rethinking the welfare state" (27 June 2012),
+  making visible who puts forward which claim and argument in a multi-speaker
+  radio discussion of dependency, conditionality and the purpose of welfare.
+topics: [welfare state, social policy, political philosophy, debate analysis]
+language: en
+authors: [{ name: Gregor Betz, role: principal }]
+# License of the analysis in the bundle (annotations, maps, reconstructions,
+# verdicts), as an SPDX identifier. Not the corpus: quoted spans stay under
+# their original licence (CC BY 3.0, Simon Wells / University of Aberdeen).
+license: CC-BY-4.0
+corpus:
+  moral-maze-welfare-state-2012.md:
+    citation: 'BBC Radio 4. "The Moral Maze: Rethinking the welfare state", broadcast 27 June 2012. Transcript from Wells, Simon. BBC Radio 4 Moral Maze Transcripts (2012.06.27_moral.maze), version 1.0. University of Aberdeen and University of Dundee, 2013. CC BY 3.0.'
+    url: http://www.simonwells.org
